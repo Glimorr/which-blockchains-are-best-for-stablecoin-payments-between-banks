@@ -1,0 +1,25 @@
+{
+  "offline_reconstructed": 26,
+  "by_network": {
+    "arc-mainnet": 2,
+    "ethereum-mainnet": 8,
+    "ethereum-sepolia": 8,
+    "rayls-testnet": 8
+  },
+  "synthetic_negative_controls": {
+    "amount_raw": true,
+    "fee_raw": true,
+    "chain_id": true,
+    "block_hash": true,
+    "decimals": true,
+    "gas_asset": true,
+    "tx_hash": true,
+    "duplicate": true,
+    "failed_receipt": true
+  },
+  "all_detected": true
+}
+PASS: archived counts, corroboration coverage, 4 native balance cases, 7 same-block explanations, 16 simulations, 9 mutation controls and 5 PNG dimensions.
+Not tested: final rendered media, public links, source availability, indexing, AI citations or official evaluator score.
+PASS: 33 unique historical public observations; 26 base fresh block identity checks; 3 new Rayls records; 4 Solana full-instruction reconstructions; 4 local mined receipts; 4 local negative calls.
+No independent consensus, legal settlement, or researcher-mined public testnet claim.

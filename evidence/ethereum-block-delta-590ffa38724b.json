@@ -1,0 +1,18 @@
+{
+  "network": "ethereum-mainnet",
+  "hash": "0x590ffa38724b7026bc42551d47ea35440310c63a29d5acbbcc5740311cd7f566",
+  "token_delta": {
+    "sender": -10000000000,
+    "recipient": 10178806139
+  },
+  "all_block_transfer_log_delta": {
+    "sender": -10000000000,
+    "recipient": 10178806139
+  },
+  "token_match": true,
+  "distinct_touching_tx_per_side": {
+    "sender": 1,
+    "recipient": 3
+  },
+  "calls": []
+}

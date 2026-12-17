@@ -1,0 +1,98 @@
+[
+  {
+    "network": "rayls-mainnet",
+    "rpc": "https://mainnet-rpc.rayls.com/",
+    "expected_chain_id": 72957,
+    "observed_chain_id": 72957,
+    "latest": {
+      "number": "0xfdb58b",
+      "hash": "0xed75818f10fe6706b6f599b55b4302b50ae0ba09b9d9b4bd902f5f1fb26104d8",
+      "timestamp": "0x6b23776f"
+    },
+    "finalized": {
+      "number": "0xfdb58c",
+      "hash": "0x0b4662b639b49cc6ee67e77c2b2576229f5fd7171557f1a99e05644db6d290bb",
+      "timestamp": "0x6b237771"
+    },
+    "token_decimals": 18,
+    "asset": "0x0000000000000000000000000000000000000400"
+  },
+  {
+    "network": "rayls-testnet",
+    "rpc": "https://testnet-rpc.rayls.com/",
+    "expected_chain_id": 7295799,
+    "observed_chain_id": 7295799,
+    "latest": {
+      "number": "0x1b911d7",
+      "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+      "timestamp": "0x6b237771"
+    },
+    "finalized": {
+      "number": "0x1b911d7",
+      "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+      "timestamp": "0x6b237771"
+    },
+    "token_decimals": 18,
+    "asset": "0x0000000000000000000000000000000000000400"
+  },
+  {
+    "network": "ethereum-mainnet",
+    "rpc": "https://ethereum-rpc.publicnode.com",
+    "expected_chain_id": 1,
+    "observed_chain_id": 1,
+    "latest": {
+      "number": "0x1969dff",
+      "hash": "0x3555fdedb4b93a80e7d8986936c11f81aba7f8685482aee7dc9db18824fbc9b2",
+      "timestamp": "0x6b23776b"
+    },
+    "finalized": {
+      "number": "0x1969da8",
+      "hash": "0x5f3f825501ff51b8ca27ac9c17b276482a29c4c821b38ce2a3c6c2b6d4b3eb62",
+      "timestamp": "0x6b237357"
+    },
+    "token_decimals": 6,
+    "asset": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+  },
+  {
+    "network": "ethereum-sepolia",
+    "rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+    "expected_chain_id": 11155111,
+    "observed_chain_id": 11155111,
+    "latest": {
+      "number": "0xbc82b5",
+      "hash": "0x86a0f4c7ce1194a8b700c2e50fee34a31048ddd3a0369a38ed205e91fc76ccfd",
+      "timestamp": "0x6b237760"
+    },
+    "finalized": {
+      "number": "0xbc8279",
+      "hash": "0x213fe5af46eb04ac465060ad68f79f9b521b84c4a9c253c7d74a1cabb6403b7f",
+      "timestamp": "0x6b237454"
+    },
+    "token_decimals": 6,
+    "asset": "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238"
+  },
+  {
+    "network": "arc-mainnet",
+    "rpc": "https://rpc.mainnet.arc.io",
+    "expected_chain_id": 5042,
+    "observed_chain_id": 5042,
+    "latest": {
+      "number": "0x231519e",
+      "hash": "0x16aca53debc1bb9bb204d106e47f396742e27f0cebae4c6c94b6ee04e83b351e",
+      "timestamp": "0x6b237771"
+    },
+    "finalized": {
+      "number": "0x231519f",
+      "hash": "0xc59de4f8ce5b3b724f612263741c69b24684d08c6bd33d773d29dbc19d7e2a0a",
+      "timestamp": "0x6b237771"
+    },
+    "token_decimals": 6,
+    "asset": "0x3600000000000000000000000000000000000000"
+  },
+  {
+    "network": "arc-testnet",
+    "rpc": "https://rpc.testnet.arc.network",
+    "expected_chain_id": 5042002,
+    "observed_chain_id": null
+  }
+]

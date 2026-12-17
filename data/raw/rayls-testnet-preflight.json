@@ -1,0 +1,148 @@
+{
+  "summary": {
+    "network": "rayls-testnet",
+    "rpc": "https://testnet-rpc.rayls.com/",
+    "expected_chain_id": 7295799,
+    "observed_chain_id": 7295799,
+    "latest": {
+      "number": "0x1b911d7",
+      "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+      "timestamp": "0x6b237771"
+    },
+    "finalized": {
+      "number": "0x1b911d7",
+      "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+      "timestamp": "0x6b237771"
+    },
+    "token_decimals": 18,
+    "asset": "0x0000000000000000000000000000000000000400"
+  },
+  "calls": [
+    {
+      "at": "2026-12-17T05:47:24.967139+00:00",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_chainId",
+        "params": []
+      },
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x6f5337"
+      }
+    },
+    {
+      "at": "2026-12-17T05:47:26.215716+00:00",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "latest",
+          false
+        ]
+      },
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+          "parentHash": "0x229ec6110c0ca10490fb6fa0097f43f2ed761f8a43bdc98276ef80f4d9c0a626",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "miner": "0x81e91099a550f46f7346abe4ac24b681974fbf6f",
+          "stateRoot": "0x97274c3662814493ae5c2f8d15165c15a70e86e44f9190e65c4de76c57317d9d",
+          "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "difficulty": "0x0",
+          "number": "0x1b911d7",
+          "gasLimit": "0x1dcd6500",
+          "gasUsed": "0x0",
+          "timestamp": "0x6b237771",
+          "extraData": "0x",
+          "mixHash": "0x0d860aa787d6d54c1079851a55d9080d8ecd8ebdd61394950b836f9f93187719",
+          "nonce": "0x000001160003fd7a",
+          "baseFeePerGas": "0xb2d05e000",
+          "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "blobGasUsed": "0x0",
+          "excessBlobGas": "0x0",
+          "parentBeaconBlockRoot": "0x0d860aa787d6d54c1079851a55d9080d8ecd8ebdd61394950b836f9f93187719",
+          "requestsHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "size": "0x26d",
+          "uncles": [],
+          "transactions": [],
+          "withdrawals": []
+        }
+      }
+    },
+    {
+      "at": "2026-12-17T05:47:26.941913+00:00",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "eth_getBlockByNumber",
+        "params": [
+          "finalized",
+          false
+        ]
+      },
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "hash": "0xa54ec2323618428c49df2106e68bbf2e7ec38199cf3d30ae5450c99116bcedd0",
+          "parentHash": "0x229ec6110c0ca10490fb6fa0097f43f2ed761f8a43bdc98276ef80f4d9c0a626",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "miner": "0x81e91099a550f46f7346abe4ac24b681974fbf6f",
+          "stateRoot": "0x97274c3662814493ae5c2f8d15165c15a70e86e44f9190e65c4de76c57317d9d",
+          "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "difficulty": "0x0",
+          "number": "0x1b911d7",
+          "gasLimit": "0x1dcd6500",
+          "gasUsed": "0x0",
+          "timestamp": "0x6b237771",
+          "extraData": "0x",
+          "mixHash": "0x0d860aa787d6d54c1079851a55d9080d8ecd8ebdd61394950b836f9f93187719",
+          "nonce": "0x000001160003fd7a",
+          "baseFeePerGas": "0xb2d05e000",
+          "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "blobGasUsed": "0x0",
+          "excessBlobGas": "0x0",
+          "parentBeaconBlockRoot": "0x0d860aa787d6d54c1079851a55d9080d8ecd8ebdd61394950b836f9f93187719",
+          "requestsHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "size": "0x26d",
+          "uncles": [],
+          "transactions": [],
+          "withdrawals": []
+        }
+      }
+    },
+    {
+      "at": "2026-12-17T05:47:27.273169+00:00",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x0000000000000000000000000000000000000400",
+            "data": "0x313ce567"
+          },
+          "latest"
+        ]
+      },
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000012"
+      }
+    }
+  ]
+}

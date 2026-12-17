@@ -1,0 +1,919 @@
+{
+  "rayls": [
+    [],
+    [
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0x7d01d9dbed5048fba796b31709c27e8e7910d6d3db7b86b8ddc7100d51589ed3",
+        "block": 28905486,
+        "block_hash": "0x71207ead5efb6597d8c20aa88d0771870cc26203ddbc261d864a652129b8547a",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77",
+        "block": 28898907,
+        "block_hash": "0xfa35a6687e996179a1a7116d8a116f83986e096dc1061b8d9f08f089c8fb794e",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0xde176f943b80fbeaa0c3f630dd58440a77fa79429b57a024b2340d0932dcec7e",
+        "block": 28892312,
+        "block_hash": "0xc490d86c60264e65b2f81fe5f007e33f612114c4061585770e763cc2be07151b",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0xad2c47edd5b9054327f223352cb49feedbf9800eba7641b413a87b822bb2686f",
+        "block": 28885724,
+        "block_hash": "0x1ceecfe4f098b437f1c79016a5d88580357d582d8739ce66097065a7bfecd01f",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0x5a6cef3ea72ad77fad9acf975fa88e1653e2161894ad1d8dc6c6a703ca5bdad1",
+        "block": 28879132,
+        "block_hash": "0xbef51858dfb3c757faa9c647cbf7dc13defe59facb896f0ac90706a25ed1d6ad",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0x60642e92bbd7ac7931a4f5755c09131055ee0d6e8924e7ba9e73a23a2b63db90",
+        "block": 28872546,
+        "block_hash": "0xea0fbefae8486bbfa171dbb0ac7007a601371df44c4579a2693f433836e367ab",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0x5b7e9fd88edb3be8df4f4e121438786009ec9342dfeedbf47caa26f1dd1f2988",
+        "block": 28865956,
+        "block_hash": "0x8fc2c3ab31836005af3d15950fce35c1a2aaf9ba536d0f4ae1c3d18158e5ebd8",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      },
+      {
+        "network": "rayls-testnet",
+        "tx_hash": "0xfca6dbe512a1670c69531a03cfed987867763da13d61872c64c0ec9f05a1276b",
+        "block": 28859363,
+        "block_hash": "0xb29a7d09a5c9e6e47158188b07b87e86870e93ac50b55d02e2d0d8260dc0e72f",
+        "type": "native",
+        "amount_raw": "10000000000000000",
+        "decimals": 18,
+        "fee_raw": "1008000000021000",
+        "gas_decimals": 18,
+        "gas_asset": "USDr",
+        "explorer_rpc_event_match": true
+      }
+    ]
+  ],
+  "alternate": [
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0x5cf93a5d45e354788e47c4665881ee17dca578ba58fbf6d5fb4ac3fc7bfd10f8",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x5cf93a5d45e354788e47c4665881ee17dca578ba58fbf6d5fb4ac3fc7bfd10f8"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.953898+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d69",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.630331+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0xdd174da1b1a6502cc1bd7c00bcf881ec4594a37280d0dd9aa7c243cb4bea71e3",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xdd174da1b1a6502cc1bd7c00bcf881ec4594a37280d0dd9aa7c243cb4bea71e3"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.954316+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d69",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.778429+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0xa335d744f209597a1f1156b9190fe84395de5c04d7314fd0039c14463e8db89c",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xa335d744f209597a1f1156b9190fe84395de5c04d7314fd0039c14463e8db89c"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.954645+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d69",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.591905+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0x79245a424f33fef09364f832523eb544d7f6ff6f1283d981f45446686e1a3478",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x79245a424f33fef09364f832523eb544d7f6ff6f1283d981f45446686e1a3478"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.955494+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d69",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:19.551460+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0xf44eca54b3c633d4754c3a006cd0f8f49a67e044637441289d0488bb2cca248f",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xf44eca54b3c633d4754c3a006cd0f8f49a67e044637441289d0488bb2cca248f"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.955944+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d69",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.530804+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0x8de812e0fe26dfa0126ae55330e793c51055dfd8c650c629a788912126347ab0",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x8de812e0fe26dfa0126ae55330e793c51055dfd8c650c629a788912126347ab0"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.956506+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d6a",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:19.508661+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0x51f3b901153b819a5d2d377f973a6aa95a5d4eaa916b1b10ed7a3f13f1c920a7",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x51f3b901153b819a5d2d377f973a6aa95a5d4eaa916b1b10ed7a3f13f1c920a7"
+            ]
+          },
+          "utc": "2026-12-17T05:51:18.965466+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d6a",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.589777+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-mainnet",
+      "tx_hash": "0x590ffa38724b7026bc42551d47ea35440310c63a29d5acbbcc5740311cd7f566",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x590ffa38724b7026bc42551d47ea35440310c63a29d5acbbcc5740311cd7f566"
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.048773+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://eth.llamarpc.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x1969d6a",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.588306+00:00",
+          "http": 525,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0x087fb351e1c9a6bbfae758efaa58b824bfc3a794c7cf79bb1a0e7fe696a41936",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x087fb351e1c9a6bbfae758efaa58b824bfc3a794c7cf79bb1a0e7fe696a41936"
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.110594+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc823c",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.369780+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0x749eeabee7ae2f6536515872fd5e4f97019e67804231b12f84148c4ccbedf1b8",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x749eeabee7ae2f6536515872fd5e4f97019e67804231b12f84148c4ccbedf1b8"
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.640376+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc823f",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:20.868196+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0x31507a8a156157771724e1e28467db4e8faaa21adfe6736f6b528e2ac33aecfe",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x31507a8a156157771724e1e28467db4e8faaa21adfe6736f6b528e2ac33aecfe"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.080649+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8240",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.311304+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0xea0f74578a97481aaf929712fb7114d4be07cc39897a4c7955f65975a45b9c3b",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xea0f74578a97481aaf929712fb7114d4be07cc39897a4c7955f65975a45b9c3b"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.082633+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8243",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.349386+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0x310f0051491a65018c3293002173a1a67276febdbb7f3b7facb0990196e33d28",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x310f0051491a65018c3293002173a1a67276febdbb7f3b7facb0990196e33d28"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.131605+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8245",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.337080+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0x2dd9b59d98389f7d4f3654e83a080b537f812ec7d88748ae6b69707a22b8ea8b",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x2dd9b59d98389f7d4f3654e83a080b537f812ec7d88748ae6b69707a22b8ea8b"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.143974+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8246",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.371229+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0xc3a10aee640499260c5c7045fed2e8c53f9a6e821f037d4ffac3921103e1f4fa",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xc3a10aee640499260c5c7045fed2e8c53f9a6e821f037d4ffac3921103e1f4fa"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.175275+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8246",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.384439+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "ethereum-sepolia",
+      "tx_hash": "0xd48d69b9d92235201f56e50ba0c807bfaecfc6743e4fe013ce1b1d159766bb11",
+      "receipt_block_fee_match": false,
+      "available": false,
+      "calls": [
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xd48d69b9d92235201f56e50ba0c807bfaecfc6743e4fe013ce1b1d159766bb11"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.541061+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        },
+        {
+          "url": "https://rpc.sepolia.org",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0xbc8247",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.780403+00:00",
+          "http": 404,
+          "error": "Expecting value: line 1 column 1 (char 0)"
+        }
+      ]
+    },
+    {
+      "network": "arc-mainnet",
+      "tx_hash": "0xfa9cc4b203a038f94318210078ec845d45bef33fc4ec458add68ad7db1590476",
+      "receipt_block_fee_match": true,
+      "available": true,
+      "calls": [
+        {
+          "url": "https://arc-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0xfa9cc4b203a038f94318210078ec845d45bef33fc4ec458add68ad7db1590476"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.579678+00:00",
+          "http": 200,
+          "response": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "result": {
+              "type": "0x2",
+              "status": "0x1",
+              "cumulativeGasUsed": "0x20f1a",
+              "logs": [
+                {
+                  "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                  "topics": [
+                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                    "0x000000000000000000000000c4484b4bdf7486737972d82ad9a3bdf4e9579986",
+                    "0x000000000000000000000000fc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+                  ],
+                  "data": "0x00000000000000000000000000000000000000000000005bf9bae6ddeb02298c",
+                  "blockHash": "0xc05897e18914e2b32c7de8aea8cb76947ebd4828ac3fb6dd9544bb51ad0f902d",
+                  "blockNumber": "0x2315169",
+                  "blockTimestamp": "0x6b237756",
+                  "transactionHash": "0xfa9cc4b203a038f94318210078ec845d45bef33fc4ec458add68ad7db1590476",
+                  "transactionIndex": "0x1",
+                  "logIndex": "0x2",
+                  "removed": false
+                }
+              ],
+              "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000002000000000008000000000000000000000000002000000000000000400000000000000000000000000000000000000000000000004080000000001000",
+              "transactionHash": "0xfa9cc4b203a038f94318210078ec845d45bef33fc4ec458add68ad7db1590476",
+              "transactionIndex": "0x1",
+              "blockHash": "0xc05897e18914e2b32c7de8aea8cb76947ebd4828ac3fb6dd9544bb51ad0f902d",
+              "blockNumber": "0x2315169",
+              "gasUsed": "0x5208",
+              "effectiveGasPrice": "0x51f4d5c00",
+              "from": "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+              "to": "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+              "contractAddress": null
+            }
+          }
+        },
+        {
+          "url": "https://arc-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x2315169",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:22.071739+00:00",
+          "http": 200,
+          "response": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "result": {
+              "hash": "0xc05897e18914e2b32c7de8aea8cb76947ebd4828ac3fb6dd9544bb51ad0f902d",
+              "parentHash": "0x26a77a3865c597ecb1d9b9a94fa2996b762a9227187655e93d276328eba13a17",
+              "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+              "miner": "0x8a4bbe60e224319cea6a7fe525c8251eee7f6624",
+              "stateRoot": "0xae1110aa508dc2bd827920a65bd4330d163cd1bf2daf12951c29c50df65005dd",
+              "transactionsRoot": "0xa7fbcf15d281422ae3b346ae065e9f863f0acd55d4f0191af6f0073a10171ac8",
+              "receiptsRoot": "0x951990f8cb140b29df5d254312a39560d29b0dd6855b36140cb4f5c358ce456f",
+              "logsBloom": "0x00000000000000000000000000000000000000202000000020000000000000000000000820001000000000000000000000000000000000000400000000000000000000008000000000000008000000800000000000000000000000002000000000000000000000002400040000000000000000000004000010000050000002000020000000000000000000080000000000004000000000000000010000000200002000000000000000800100000004000000000000000000000000080000000000000002000000020008800000000000000008000000002040000000000000400000000000000000000000000000000000000000800000004080040000001000",
+              "difficulty": "0x0",
+              "number": "0x2315169",
+              "gasLimit": "0x1c9c380",
+              "gasUsed": "0x2c94b",
+              "timestamp": "0x6b237756",
+              "extraData": "0x00000004a817c800",
+              "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "nonce": "0x0000000000000000",
+              "baseFeePerGas": "0x4a817c800",
+              "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+              "blobGasUsed": "0x0",
+              "excessBlobGas": "0x0",
+              "parentBeaconBlockRoot": "0x26a77a3865c597ecb1d9b9a94fa2996b762a9227187655e93d276328eba13a17",
+              "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "size": "0x59f",
+              "uncles": [],
+              "transactions": [
+                "0x4cf78f20296214b44641aaf66ca8437472e3d7662cdea30f351ce9d50d76c45c",
+                "0xfa9cc4b203a038f94318210078ec845d45bef33fc4ec458add68ad7db1590476",
+                "0x513ad8ed3db962e9317e2b59b9fb176a076b605cbc3ace705486ac7c6db452d9"
+              ],
+              "withdrawals": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "network": "arc-mainnet",
+      "tx_hash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+      "receipt_block_fee_match": true,
+      "available": true,
+      "calls": [
+        {
+          "url": "https://arc-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getTransactionReceipt",
+            "params": [
+              "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98"
+            ]
+          },
+          "utc": "2026-12-17T05:51:21.581774+00:00",
+          "http": 200,
+          "response": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "result": {
+              "type": "0x2",
+              "status": "0x1",
+              "cumulativeGasUsed": "0x5208",
+              "logs": [
+                {
+                  "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+                  "topics": [
+                    "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                    "0x000000000000000000000000c4484b4bdf7486737972d82ad9a3bdf4e9579986",
+                    "0x000000000000000000000000fc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+                  ],
+                  "data": "0x000000000000000000000000000000000000000000000023f588cda1805e298c",
+                  "blockHash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+                  "blockNumber": "0x2315199",
+                  "blockTimestamp": "0x6b23776e",
+                  "transactionHash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+                  "transactionIndex": "0x0",
+                  "logIndex": "0x0",
+                  "removed": false
+                }
+              ],
+              "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000002000000000008000000000000000000000000002000000000000000400000000000000000000000000000000000000000000000004080000000001000",
+              "transactionHash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+              "transactionIndex": "0x0",
+              "blockHash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+              "blockNumber": "0x2315199",
+              "gasUsed": "0x5208",
+              "effectiveGasPrice": "0x51f4d5c00",
+              "from": "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+              "to": "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+              "contractAddress": null
+            }
+          }
+        },
+        {
+          "url": "https://arc-rpc.publicnode.com",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": 1,
+            "method": "eth_getBlockByNumber",
+            "params": [
+              "0x2315199",
+              false
+            ]
+          },
+          "utc": "2026-12-17T05:51:22.432822+00:00",
+          "http": 200,
+          "response": {
+            "jsonrpc": "2.0",
+            "result": {
+              "baseFeePerGas": "0x4a817c800",
+              "blobGasUsed": "0x0",
+              "difficulty": "0x0",
+              "excessBlobGas": "0x0",
+              "extraData": "0x00000004a817c800",
+              "gasLimit": "0x1c9c380",
+              "gasUsed": "0x5208",
+              "hash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+              "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000002000000000008000000000000000000000000002000000000000000400000000000000000000000000000000000000000000000004080000000001000",
+              "miner": "0x3f37c5a86f07c06b8888171d0a73a22f4cf35c8c",
+              "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "nonce": "0x0000000000000000",
+              "number": "0x2315199",
+              "parentBeaconBlockRoot": "0xabef7fa03d85f3f60e91b335c820897ec8f9b90f92b72bc4bc314583cb985a79",
+              "parentHash": "0xabef7fa03d85f3f60e91b335c820897ec8f9b90f92b72bc4bc314583cb985a79",
+              "receiptsRoot": "0xff3dd7c5ad7026f918985f111a2db8d1ba1aae09cc156b01ff977aaf886e99f1",
+              "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+              "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+              "size": "0x2f3",
+              "stateRoot": "0x95e5e7349936dfbca7fcda835f113196bf77b1d4f3ed93a700073ac529e86846",
+              "timestamp": "0x6b23776e",
+              "transactions": [
+                "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98"
+              ],
+              "transactionsRoot": "0x97b816abd0d2dcfe660c68ed79d5448bb2c5c04c6eafa94bd4ef833df57478c9",
+              "uncles": [],
+              "withdrawals": [],
+              "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+            },
+            "id": 1
+          }
+        }
+      ]
+    }
+  ]
+}

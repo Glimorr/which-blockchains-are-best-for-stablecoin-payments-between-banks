@@ -1,0 +1,311 @@
+{
+  "row": {
+    "network": "arc-mainnet",
+    "chain_id": 5042,
+    "tx_hash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+    "block": 36786585,
+    "block_hash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+    "type": "native-value",
+    "amount_raw": "663328659809486383500",
+    "decimals": 18,
+    "fee_raw": "462000000000000",
+    "gas_decimals": 18,
+    "gas_used": 21000,
+    "effective_gas_price": "22000000000",
+    "asset": "native",
+    "gas_asset": "USDC",
+    "sender": "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+    "recipient": "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+  },
+  "state": {
+    "before": {
+      "from": {
+        "native": 663419575432388883000,
+        "token": 663419575
+      },
+      "to": {
+        "native": 21490858460773686286286828,
+        "token": 21490858460773
+      }
+    },
+    "after": {
+      "from": {
+        "native": 90453622902499500,
+        "token": 90453
+      },
+      "to": {
+        "native": 21491521789433495772670328,
+        "token": 21491521789433
+      }
+    }
+  },
+  "calls": [
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98"
+        ]
+      },
+      "utc": "2026-12-17T05:54:08.561225+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "type": "0x2",
+          "chainId": "0x13b2",
+          "nonce": "0x66",
+          "gas": "0x7b0c",
+          "maxFeePerGas": "0x9e7ec541f",
+          "maxPriorityFeePerGas": "0x77359400",
+          "to": "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+          "value": "0x23f588cda1805e298c",
+          "accessList": [],
+          "input": "0x",
+          "r": "0xb9c151da485d313ad80f25b21d27f05e1546f58abc6fd5cba6ffb727be01b47f",
+          "s": "0x2e0dfffb5ff716dec13ccbd7620c359dd5ae50bec934b2a96bc585199472efa1",
+          "yParity": "0x0",
+          "v": "0x0",
+          "hash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+          "blockHash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+          "blockNumber": "0x2315199",
+          "transactionIndex": "0x0",
+          "from": "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+          "gasPrice": "0x51f4d5c00",
+          "blockTimestamp": "0x6b23776e"
+        }
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98"
+        ]
+      },
+      "utc": "2026-12-17T05:54:08.846606+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "type": "0x2",
+          "status": "0x1",
+          "cumulativeGasUsed": "0x5208",
+          "logs": [
+            {
+              "address": "0xfffffffffffffffffffffffffffffffffffffffe",
+              "topics": [
+                "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                "0x000000000000000000000000c4484b4bdf7486737972d82ad9a3bdf4e9579986",
+                "0x000000000000000000000000fc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+              ],
+              "data": "0x000000000000000000000000000000000000000000000023f588cda1805e298c",
+              "blockHash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+              "blockNumber": "0x2315199",
+              "blockTimestamp": "0x6b23776e",
+              "transactionHash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+              "transactionIndex": "0x0",
+              "logIndex": "0x0",
+              "removed": false
+            }
+          ],
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000000002000000000008000000000000000000000000002000000000000000400000000000000000000000000000000000000000000000004080000000001000",
+          "transactionHash": "0x3c76b3c2a1fa3d5ae83d3530a039879a9207d8052ecd7e48a9e56db6b63ebc98",
+          "transactionIndex": "0x0",
+          "blockHash": "0xe6d6679164cd8260afe172bddfe64f524ba5e35ec9552c2c956242163fa26812",
+          "blockNumber": "0x2315199",
+          "gasUsed": "0x5208",
+          "effectiveGasPrice": "0x51f4d5c00",
+          "from": "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+          "to": "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+          "contractAddress": null
+        }
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+          "0x2315198"
+        ]
+      },
+      "utc": "2026-12-17T05:54:09.094431+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x23f6cbcce880013238"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x3600000000000000000000000000000000000000",
+            "data": "0x70a08231000000000000000000000000c4484b4bdf7486737972d82ad9a3bdf4e9579986"
+          },
+          "0x2315198"
+        ]
+      },
+      "utc": "2026-12-17T05:54:09.755816+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x00000000000000000000000000000000000000000000000000000000278afab7"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+          "0x2315198"
+        ]
+      },
+      "utc": "2026-12-17T05:54:10.161883+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x11c6ddc586c1934d58ffec"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x3600000000000000000000000000000000000000",
+            "data": "0x70a08231000000000000000000000000fc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+          },
+          "0x2315198"
+        ]
+      },
+      "utc": "2026-12-17T05:54:10.856635+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x0000000000000000000000000000000000000000000000000000138bbafc0665"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xc4484b4bdf7486737972d82ad9a3bdf4e9579986",
+          "0x2315199"
+        ]
+      },
+      "utc": "2026-12-17T05:54:11.545890+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x1415b173dc028ac"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x3600000000000000000000000000000000000000",
+            "data": "0x70a08231000000000000000000000000c4484b4bdf7486737972d82ad9a3bdf4e9579986"
+          },
+          "0x2315199"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.214704+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000016155"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xfc28e69a190ac9fa9ce09e3d1e76709a83ea1e73",
+          "0x2315199"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.454426+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x11c701bb0f8f34cdb72978"
+      }
+    },
+    {
+      "url": "https://rpc.mainnet.arc.io",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x3600000000000000000000000000000000000000",
+            "data": "0x70a08231000000000000000000000000fc28e69a190ac9fa9ce09e3d1e76709a83ea1e73"
+          },
+          "0x2315199"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.901621+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x0000000000000000000000000000000000000000000000000000138be2859df9"
+      }
+    }
+  ],
+  "result": "reconstructed",
+  "amount18": "663328659809486383500",
+  "fee18": "462000000000000",
+  "sender_delta18": "663329121809486383500",
+  "recipient_delta18": "663328659809486383500",
+  "block_delta_matches": true,
+  "interface_matches": true,
+  "remainders18": [
+    "432388883000",
+    "686286286828",
+    "622902499500",
+    "495772670328"
+  ]
+}

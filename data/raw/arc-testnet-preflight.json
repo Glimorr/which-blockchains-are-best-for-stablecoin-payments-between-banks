@@ -1,0 +1,20 @@
+{
+  "summary": {
+    "network": "arc-testnet",
+    "rpc": "https://rpc.testnet.arc.network",
+    "expected_chain_id": 5042002,
+    "observed_chain_id": null
+  },
+  "calls": [
+    {
+      "at": "2026-12-17T05:47:24.970423+00:00",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_chainId",
+        "params": []
+      },
+      "error": "HTTPSConnectionPool(host='rpc.testnet.arc.network', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='rpc.testnet.arc.network', port=443): Failed to resolve 'rpc.testnet.arc.network' ([Errno -2] Name or service not known)\"))"
+    }
+  ]
+}

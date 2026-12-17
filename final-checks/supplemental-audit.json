@@ -1,0 +1,59 @@
+{
+  "unique_historical_transfers": 33,
+  "base_fresh_rpc_block_hash_matches": 26,
+  "new_rayls_historical": 3,
+  "solana_two_source_reconstructed": 4,
+  "solana_instruction_deltas": [
+    {
+      "signature": "8jWb9cWWmzeq4zWQj9sRnyenQBBDP1CNAGiQb8Akkw4MMhgK2XJPVpgJFf4Hu7FygFQUXEFPzPQtY1dhjsm28wk",
+      "slot": 482510374,
+      "outer_instruction_amount": "1",
+      "raw_deltas": {
+        "71yjMnScQYap5C4Tof9vcihTCfUoGQMRQRk8Hp3FBJEY": -10,
+        "5RZHGLtc1TLGgX5fuNFKnmhZvBFtN6uFjBTUGP1JRTFM": 1
+      },
+      "fee_lamports": 59474,
+      "transfer_count": 2,
+      "all_instructions_reconciled": true
+    },
+    {
+      "signature": "3jTGRknPqLVrWSUTtwbgNnvGG5MNa1ukTz7kcqTQNHpZqEA47QCPpg3A1jRKBnPYw5eB4ejDPiJwsU6qUwUqBaJK",
+      "slot": 482510374,
+      "outer_instruction_amount": "250000000",
+      "raw_deltas": {
+        "ABhPxniewtj9dmmpMevhU1frT4Rk19s5Pg6ZVkEhyzSX": -250000000,
+        "FAdQ4UwvtoVuJgGF9HtkFA3NfJdDX46zsZMxCuecQb4o": 250000000
+      },
+      "fee_lamports": 5000,
+      "transfer_count": 1,
+      "all_instructions_reconciled": true
+    },
+    {
+      "signature": "5zzfvZCtecmosvS5NxkcS58thmrFywogrEWVJocFrUjc3YGaL1DnPzWw6NWrxk1ogA6zYNkEtL5kxPLtbS5KEFYT",
+      "slot": 482510374,
+      "outer_instruction_amount": "233310000",
+      "raw_deltas": {
+        "7v7Rsgp42EBcLkmKGUP7WfkPQrrTaabKKdAF2sfWSTY7": -233310000,
+        "BfMKfPxrCjhHoBeDUamxzoRKybbaoAvwXRJyNkY37oYP": 233310000
+      },
+      "fee_lamports": 5725,
+      "transfer_count": 1,
+      "all_instructions_reconciled": true
+    },
+    {
+      "signature": "37bAhkA9CxotttpcVFiGz3HbNMYiyAFCoyDm3kXkSKbzbNBMH93Lm7n1CQwZPtp1DKsmsmCaL1sU9Hfyu5YDeqV4",
+      "slot": 482510374,
+      "outer_instruction_amount": "49405374",
+      "raw_deltas": {
+        "kSzWfcbLnpS6HTuQVLcMVNzErz6U7MtvwY5g2ZQPczB": -49405374,
+        "5s6p4cF6LaMuX5EBk5SVD6jn2cTZj9VcaXzwDXMA2BTe": 49405374
+      },
+      "fee_lamports": 410000,
+      "transfer_count": 1,
+      "all_instructions_reconciled": true
+    }
+  ],
+  "local_mined_reconciled": 4,
+  "local_read_only_negative_controls": 4,
+  "scope": "historical public observations, separate local developer chain, no newly mined public testnet payment"
+}

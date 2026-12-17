@@ -1,0 +1,18 @@
+{
+  "network": "ethereum-sepolia",
+  "hash": "0xc3a10aee640499260c5c7045fed2e8c53f9a6e821f037d4ffac3921103e1f4fa",
+  "token_delta": {
+    "sender": 0,
+    "recipient": 10008006
+  },
+  "all_block_transfer_log_delta": {
+    "sender": 0,
+    "recipient": 10008006
+  },
+  "token_match": true,
+  "distinct_touching_tx_per_side": {
+    "sender": 2,
+    "recipient": 1
+  },
+  "calls": []
+}

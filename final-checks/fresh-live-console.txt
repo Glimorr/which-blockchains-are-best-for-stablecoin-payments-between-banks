@@ -1,0 +1,7 @@
+Fresh public RPC checks | read only | UTC 2026-12-17T06:38:31.866803+00:00
+ethereum-mainnet 8 / 8 receipt + event + fee + block + finalized height match
+ethereum-sepolia 8 / 8 receipt + event + fee + block + finalized height match
+arc-mainnet 2 / 2 receipt + event + fee + block + finalized height match
+rayls-testnet 8 / 8 receipt + event + fee + block + finalized height match
+TOTAL: 26 / 26
+Endpoint-reported finality; not independent consensus or legal finality.

@@ -1,0 +1,305 @@
+{
+  "row": {
+    "network": "rayls-testnet",
+    "tx_hash": "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77",
+    "block": 28898907,
+    "block_hash": "0xfa35a6687e996179a1a7116d8a116f83986e096dc1061b8d9f08f089c8fb794e",
+    "type": "native",
+    "amount_raw": "10000000000000000",
+    "decimals": 18,
+    "fee_raw": "1008000000021000",
+    "gas_decimals": 18,
+    "gas_asset": "USDr",
+    "explorer_rpc_event_match": true
+  },
+  "state": {
+    "before": {
+      "from": {
+        "native": 42795934303998943116,
+        "token": 42795934303998943116
+      },
+      "to": {
+        "native": 210000000000000000,
+        "token": 210000000000000000
+      }
+    },
+    "after": {
+      "from": {
+        "native": 42784926303998922116,
+        "token": 42784926303998922116
+      },
+      "to": {
+        "native": 220000000000000000,
+        "token": 220000000000000000
+      }
+    }
+  },
+  "calls": [
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getTransactionByHash",
+        "params": [
+          "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77"
+        ]
+      },
+      "utc": "2026-12-17T05:54:08.562214+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "type": "0x2",
+          "chainId": "0x6f5337",
+          "nonce": "0xef",
+          "gas": "0x668a",
+          "maxFeePerGas": "0x165a0bc001",
+          "maxPriorityFeePerGas": "0x1",
+          "to": "0x8ac95c63a29e62d101d3dd117a3a603fcfc9db84",
+          "value": "0x2386f26fc10000",
+          "accessList": [],
+          "input": "0x",
+          "r": "0x10f1fb8bf8c42e3e7051c2bf03ed12403c9e9988bb7b9327e502aac580401a79",
+          "s": "0x58a385842d76f7f336fb8d0c2ee04820e6d9c5c8674008033fdb19231aa03b42",
+          "yParity": "0x0",
+          "v": "0x0",
+          "hash": "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77",
+          "blockHash": "0xfa35a6687e996179a1a7116d8a116f83986e096dc1061b8d9f08f089c8fb794e",
+          "blockNumber": "0x1b8f65b",
+          "transactionIndex": "0x0",
+          "from": "0xec37113ab9d56267cd2eca1a0b3929cbb012fb83",
+          "gasPrice": "0xb2d05e001"
+        }
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getTransactionReceipt",
+        "params": [
+          "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77"
+        ]
+      },
+      "utc": "2026-12-17T05:54:09.342264+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "type": "0x2",
+          "status": "0x1",
+          "cumulativeGasUsed": "0x5208",
+          "logs": [
+            {
+              "address": "0x0000000000000000000000000000000000000400",
+              "topics": [
+                "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+                "0x000000000000000000000000ec37113ab9d56267cd2eca1a0b3929cbb012fb83",
+                "0x0000000000000000000000008ac95c63a29e62d101d3dd117a3a603fcfc9db84"
+              ],
+              "data": "0x000000000000000000000000000000000000000000000000002386f26fc10000",
+              "blockHash": "0xfa35a6687e996179a1a7116d8a116f83986e096dc1061b8d9f08f089c8fb794e",
+              "blockNumber": "0x1b8f65b",
+              "blockTimestamp": "0x6b236868",
+              "transactionHash": "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77",
+              "transactionIndex": "0x0",
+              "logIndex": "0x0",
+              "removed": false
+            }
+          ],
+          "logsBloom": "0x00000000000000008000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000800000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000080800000000000000000000000000000000000000000000000000000000000000000000000000002400000000000000000000000000000000800000000000000000040000000000000000000000000000000000000000000000002000000000000000000",
+          "transactionHash": "0x5c41eade95c593f6d12f8c177b20152700f47b660feeaee203aaab4e99b95f77",
+          "transactionIndex": "0x0",
+          "blockHash": "0xfa35a6687e996179a1a7116d8a116f83986e096dc1061b8d9f08f089c8fb794e",
+          "blockNumber": "0x1b8f65b",
+          "gasUsed": "0x5208",
+          "effectiveGasPrice": "0xb2d05e001",
+          "from": "0xec37113ab9d56267cd2eca1a0b3929cbb012fb83",
+          "to": "0x8ac95c63a29e62d101d3dd117a3a603fcfc9db84",
+          "contractAddress": null
+        }
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xec37113ab9d56267cd2eca1a0b3929cbb012fb83",
+          "0x1b8f65a"
+        ]
+      },
+      "utc": "2026-12-17T05:54:09.907797+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x251e9b381c4cf9f8c"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x0000000000000000000000000000000000000400",
+            "data": "0x70a08231000000000000000000000000ec37113ab9d56267cd2eca1a0b3929cbb012fb83"
+          },
+          "0x1b8f65a"
+        ]
+      },
+      "utc": "2026-12-17T05:54:10.591310+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x00000000000000000000000000000000000000000000000251e9b381c4cf9f8c"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0x8ac95c63a29e62d101d3dd117a3a603fcfc9db84",
+          "0x1b8f65a"
+        ]
+      },
+      "utc": "2026-12-17T05:54:11.016836+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x2ea11e32ad50000"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x0000000000000000000000000000000000000400",
+            "data": "0x70a082310000000000000000000000008ac95c63a29e62d101d3dd117a3a603fcfc9db84"
+          },
+          "0x1b8f65a"
+        ]
+      },
+      "utc": "2026-12-17T05:54:11.495657+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x00000000000000000000000000000000000000000000000002ea11e32ad50000"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0xec37113ab9d56267cd2eca1a0b3929cbb012fb83",
+          "0x1b8f65b"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.220415+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x251c297ca0b1f4d84"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x0000000000000000000000000000000000000400",
+            "data": "0x70a08231000000000000000000000000ec37113ab9d56267cd2eca1a0b3929cbb012fb83"
+          },
+          "0x1b8f65b"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.595547+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x00000000000000000000000000000000000000000000000251c297ca0b1f4d84"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_getBalance",
+        "params": [
+          "0x8ac95c63a29e62d101d3dd117a3a603fcfc9db84",
+          "0x1b8f65b"
+        ]
+      },
+      "utc": "2026-12-17T05:54:12.993982+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x30d98d59a960000"
+      }
+    },
+    {
+      "url": "https://testnet-rpc.rayls.com/",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "eth_call",
+        "params": [
+          {
+            "to": "0x0000000000000000000000000000000000000400",
+            "data": "0x70a082310000000000000000000000008ac95c63a29e62d101d3dd117a3a603fcfc9db84"
+          },
+          "0x1b8f65b"
+        ]
+      },
+      "utc": "2026-12-17T05:54:13.671153+00:00",
+      "http": 200,
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": "0x000000000000000000000000000000000000000000000000030d98d59a960000"
+      }
+    }
+  ],
+  "result": "reconstructed",
+  "amount18": "10000000000000000",
+  "fee18": "1008000000021000",
+  "sender_delta18": "11008000000021000",
+  "recipient_delta18": "10000000000000000",
+  "block_delta_matches": true,
+  "interface_matches": true,
+  "remainders18": [
+    "0",
+    "0",
+    "0",
+    "0"
+  ]
+}

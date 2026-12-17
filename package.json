@@ -1,0 +1,9 @@
+{
+  "name": "bank-stablecoin-settlement-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Optional local Axyl reproduction only",
+  "dependencies": {
+    "ethers": "6.15.0"
+  }
+}

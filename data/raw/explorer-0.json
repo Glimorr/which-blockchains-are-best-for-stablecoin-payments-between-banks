@@ -1,0 +1,4974 @@
+{
+  "url": "https://explorer.rayls.com/api/v2/transactions",
+  "status": 200,
+  "response": {
+    "items": [
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16627077,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375484,
+        "timestamp": "2026-12-17T05:47:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5779000000000000001",
+                    "3423635585",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2407743360000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 130,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x66749a66d321a4d64ca45bb616d220dfd8075b2507645412d0a7fc6c68076488",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c000000000000000000000000000000000000000000000000503321e1acfb800100000000000000000000000000000000000000000000000000000000cc1088810000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16627077,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375483,
+        "timestamp": "2026-12-17T05:47:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "214",
+                  [
+                    "140221150000000000000001",
+                    "10970066",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2406983040000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 130,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xe2e25aee7d0e0a026dff7c086e30be4284db35b80e243160d5e6e2e2cbc05df6",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000d6000000000000000000000000000000000000000000001db1675da981cd2300010000000000000000000000000000000000000000000000000000000000a763d20000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16627076,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375482,
+        "timestamp": "2026-12-17T05:47:18.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2411000000000000001",
+                    "9003180",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188166400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 131,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xf4f7caae19651367adba9a0defdb3a4b23be1130acdd30a3968ce252e9fdac92",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f000000000000000000000000000000000000000000000000217597b9d977800100000000000000000000000000000000000000000000000000000000008960ac0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16627074,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375481,
+        "timestamp": "2026-12-17T05:47:16.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "140221150000000000000001",
+                    "109418427",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 133,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xd1f9116734d9a0ab5610c1c1979263abc37f241aed432ca190e5d63c86966869",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001db1675da981cd23000100000000000000000000000000000000000000000000000000000000068597bb000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626841,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375480,
+        "timestamp": "2026-12-17T05:42:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "140013679000000000000001",
+                    "100987267",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 366,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x1d4fb104cdfd96cb84d9a4378771cbffb22d5ada6b4857ede3ec3c47c0ae5334",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001da628209a3c4a118001000000000000000000000000000000000000000000000000000000000604f183000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626839,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375479,
+        "timestamp": "2026-12-17T05:42:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2410000000000000001",
+                    "1000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2187475200000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37977",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 368,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xe83502fef634210f378dea079423d01063a86eb207be837260d244fe24915b50",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021720a3b34b1000100000000000000000000000000000000000000000000000000000000000f42400000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626839,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375478,
+        "timestamp": "2026-12-17T05:42:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5782000000000000001",
+                    "8898642749",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 368,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x7667ce676feb7c1aa2de8b8a23dc475363f8b26212d338b7fcf40e7392581e01",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c000000000000000000000000000000000000000000000000503dca5d9b4f0001000000000000000000000000000000000000000000000000000000021266833d0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626836,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375477,
+        "timestamp": "2026-12-17T05:42:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "214",
+                  [
+                    "140013679000000000000001",
+                    "9082378",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 371,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xa5068949047e73846b85ccaa62a5eedd7fc9646a427a5d4b4aaa70c698ef915c",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000d6000000000000000000000000000000000000000000001da628209a3c4a11800100000000000000000000000000000000000000000000000000000000008a960a0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626836,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375476,
+        "timestamp": "2026-12-17T05:42:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "140013679000000000000001",
+                  "20000000",
+                  "16"
+                ],
+                [
+                  "323",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2484172800000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43128",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 371,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x36dccec49755e3937f12dfb8d1aaccf0fa50d3ee64436c309d76cab186effc3f",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001da628209a3c4a1180010000000000000000000000000000000000000000000000000000000001312d00000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000001430000000000000000000000000000000000000000000000000000000000000002",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626607,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375475,
+        "timestamp": "2026-12-17T05:37:15.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5782000000000000001",
+                    "17050747311",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 600,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xd5ff9fa820ae8dc3bc03412d687c811b9faf64909e670cce46adfef726def6ff",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c000000000000000000000000000000000000000000000000503dca5d9b4f000100000000000000000000000000000000000000000000000000000003f84dc1af0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626606,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375474,
+        "timestamp": "2026-12-17T05:37:15.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "214",
+                  [
+                    "140144301000000000000001",
+                    "10726668",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2407743360000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 601,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x532d9c1ecc09a618743f210325c25866ee46a40174d2263bc70bd0b496cc83fc",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000d6000000000000000000000000000000000000000000001dad3cdf2b2ba52480010000000000000000000000000000000000000000000000000000000000a3ad0c0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626604,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375473,
+        "timestamp": "2026-12-17T05:37:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "140144301000000000000001",
+                    "400000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 603,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x8aacffb08bf943f876ba47adda4e619c33cda6927bd80ece98d5c91ddb4cffc1",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001dad3cdf2b2ba52480010000000000000000000000000000000000000000000000000000000017d784000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626604,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375472,
+        "timestamp": "2026-12-17T05:37:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2407000000000000001",
+                    "159003180",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 603,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x06bd3aa3bf20968a3d0e801c18bae0e5bc32251efa44b7d9ddbf530789a47b94",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f000000000000000000000000000000000000000000000000216761bf465d800100000000000000000000000000000000000000000000000000000000097a322c0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626371,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375471,
+        "timestamp": "2026-12-17T05:32:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5775000000000000001",
+                    "75093987785",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2408503680000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 836,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x500e2377eab42ec407ac86d8d2ca71d3691bb23fb64685f40e983d6ea1432505",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c0000000000000000000000000000000000000000000000005024ebe719e18001000000000000000000000000000000000000000000000000000000117bf351c90000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626370,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375470,
+        "timestamp": "2026-12-17T05:32:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139841081000000000000001",
+                    "240000008",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 837,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xaa3aaf4dcf65d10a73552192934b8117c2b23d59eb55fa7e047a4936ceb090aa",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d9cccd953b2eb328001000000000000000000000000000000000000000000000000000000000e4e1c080000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626368,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375469,
+        "timestamp": "2026-12-17T05:32:08.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "139841081000000000000001",
+                  "20000000",
+                  "16"
+                ],
+                [
+                  "261",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2484172800000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43128",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 839,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xb728f96de8c6d722237f34c9b0f11f4a315c9b9fde0406cf4b5f25ca27c57701",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001d9cccd953b2eb3280010000000000000000000000000000000000000000000000000000000001312d00000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000001050000000000000000000000000000000000000000000000000000000000000001",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626147,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375468,
+        "timestamp": "2026-12-17T05:27:22.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "139777058000000000000001",
+                    "125296583",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 1060,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xfc670958a497cc6e645aecab978eef31794c0bcfc013c4023075f260c89e7b12",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001d995459f068445d0001000000000000000000000000000000000000000000000000000000000777dfc7000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626147,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375467,
+        "timestamp": "2026-12-17T05:27:22.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "367",
+                  [
+                    "6591263000000000000001",
+                    "100000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1060,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x4b41f1721fec094eca718e12fa1a4977ed62e4dae78a6ea4dd1982397195006a",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016f0000000000000000000000000000000000000000000001655026387def8980010000000000000000000000000000000000000000000000000000000005f5e1000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626146,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375466,
+        "timestamp": "2026-12-17T05:27:22.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2399000000000000001",
+                    "629",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2187475200000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37977",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1061,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x56566b62a3cb3039b0511fdd9ec9c08cfe7dd69cde0c9c2e3a46b31d5480a02c",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f000000000000000000000000000000000000000000000000214af5ca2029800100000000000000000000000000000000000000000000000000000000000002750000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16626143,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375465,
+        "timestamp": "2026-12-17T05:27:18.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "139777058000000000000001",
+                  "20082000",
+                  "16"
+                ],
+                [
+                  "349",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2484172800000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43128",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1064,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xf9ba5f02a63c99bcdd0f7126ea1135e14e77a105ae25e6c08b5df637d9679fa0",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001d995459f068445d00010000000000000000000000000000000000000000000000000000000001326d500000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000015d0000000000000000000000000000000000000000000000000000000000000002",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625916,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375464,
+        "timestamp": "2026-12-17T05:22:22.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2399000000000000001",
+                    "1000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188166400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1291,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x3d13f68703048adef163788fc237b2e8c526a66160a41a912a79d403ca08691a",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f000000000000000000000000000000000000000000000000214af5ca2029800100000000000000000000000000000000000000000000000000000000000f42400000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625914,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375463,
+        "timestamp": "2026-12-17T05:22:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "139505908000000000000001",
+                    "101896411",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 3,
+        "confirmations": 1293,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xaeb43edcfcaa986cddeeb687f39d6e6f59f8f1c3f06e20208a970346becfb026",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001d8aa163a00585320001000000000000000000000000000000000000000000000000000000000612d0db000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625914,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375462,
+        "timestamp": "2026-12-17T05:22:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5791000000000000001",
+                    "175818557796",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 2,
+        "confirmations": 1293,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xba181f30a9beae16e8a1ae855da4425ec886a8c9a0e40ac49a8a8aea1675d1ad",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c000000000000000000000000000000000000000000000000505dc3d16649800100000000000000000000000000000000000000000000000000000028ef9a49640000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625914,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375461,
+        "timestamp": "2026-12-17T05:22:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "367",
+                  [
+                    "6590004000000000000001",
+                    "593166815",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 1293,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xec99de2d189f3a27702572a2c29aac5c04ab5bcdde343707a58b221e1aa45075",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016f0000000000000000000000000000000000000000000001653ead5aa99352000100000000000000000000000000000000000000000000000000000000235b01df0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625914,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375460,
+        "timestamp": "2026-12-17T05:22:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "385",
+                  [
+                    "99964000000000000001",
+                    "111742331754",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2189548800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38013",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1293,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xdffc67a196ac64fd00bc1217c61cfe86139f3d51a2a60166552d3502794210f6",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001810000000000000000000000000000000000000000000000056b47785e372600010000000000000000000000000000000000000000000000000000001a045cab6a0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625677,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375459,
+        "timestamp": "2026-12-17T05:17:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "139492545000000000000001",
+                  "20128000",
+                  "16"
+                ],
+                [
+                  "234",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2483481600000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43116",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1530,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xd7fafc5d37de67770fdff0e48fed515b966c446142a6bdd52d68fb8cc6a2609a",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001d89e7f0b6525fa680010000000000000000000000000000000000000000000000000000000001332100000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000ea0000000000000000000000000000000000000000000000000000000000000001",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625675,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375458,
+        "timestamp": "2026-12-17T05:17:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5784000000000000001",
+                    "39532804412",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1532,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xa5e7d32fcbbfeed748859f8d90b8316cfd56a13500fb25521ff92f9c5376af55",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c0000000000000000000000000000000000000000000000005044e55ae4dc0001000000000000000000000000000000000000000000000000000000093456b93c0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625442,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375457,
+        "timestamp": "2026-12-17T05:12:09.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "214",
+                  [
+                    "139487665000000000000001",
+                    "12126999",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2407743360000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1765,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x2c80cd5037a4d101b154acaffdd8a2c7102ee79ff37330b1efb8c315972dfe0f",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000d6000000000000000000000000000000000000000000001d89a437782d57be80010000000000000000000000000000000000000000000000000000000000b90b170000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625441,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375456,
+        "timestamp": "2026-12-17T05:12:08.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "364",
+                  [
+                    "5787000000000000001",
+                    "851145845",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1766,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x0e3a9705a42c1a832ffd8d50ffcef1d714443c694f541ea071d43b78312df80d",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000016c000000000000000000000000000000000000000000000000504f8dd6d32f80010000000000000000000000000000000000000000000000000000000032bb74750000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625439,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375455,
+        "timestamp": "2026-12-17T05:12:05.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139487665000000000000001",
+                    "500000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1768,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xeda933407f0574cd177e87ba8d6158be889581aad01fb7ad963e63476547d802",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d89a437782d57be8001000000000000000000000000000000000000000000000000000000001dcd65000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625216,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375454,
+        "timestamp": "2026-12-17T05:07:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139540198000000000000001",
+                    "460093520",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 2,
+        "confirmations": 1991,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x9caec250806aec3c000af668937fd4e26ba13b8f235c472799069ae41b5a89cc",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d8c7d422d5869570001000000000000000000000000000000000000000000000000000000001b6c78500000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625216,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375453,
+        "timestamp": "2026-12-17T05:07:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2402000000000000001",
+                    "9003180",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2187475200000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37977",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 1991,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x687a1a47165c569da28bafba979849bc020d801c6bec5bfc3480f6d836b5062e",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021559e460e7d000100000000000000000000000000000000000000000000000000000000008960ac0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16625216,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375452,
+        "timestamp": "2026-12-17T05:07:12.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "139540198000000000000001",
+                    "128267448",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 1991,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x5cbc0bb5f25fefa9ec0d17100d1835c25b6d4b49d18ddae88162028705819401",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001d8c7d422d58695700010000000000000000000000000000000000000000000000000000000007a534b8000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624981,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375451,
+        "timestamp": "2026-12-17T05:02:07.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2421000000000000001",
+                    "55",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2405462400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37965",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2226,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x79252895a35abc8fd5f95361e283d637bce633a4f3d37a4b0af15eb7e5c5a21d",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021991eac4938800100000000000000000000000000000000000000000000000000000000000000370000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624979,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375450,
+        "timestamp": "2026-12-17T05:02:04.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139612424000000000000001",
+                    "343380927",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2228,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x89cf86f311a729826517789251fa4093238a21a727bc834d9dd1c5c6b53555a8",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d90679879acf4b4000100000000000000000000000000000000000000000000000000000000147793bf0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624759,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375449,
+        "timestamp": "2026-12-17T04:57:20.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2421000000000000001",
+                    "9003180",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188166400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2448,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xf6229f9eaef572856d7e4e1649b120190161119d2c257619f6eb4b43ebaa655e",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021991eac4938800100000000000000000000000000000000000000000000000000000000008960ac0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624757,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375448,
+        "timestamp": "2026-12-17T04:57:18.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "139681244000000000000001",
+                  "20000000",
+                  "16"
+                ],
+                [
+                  "283",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2483481600000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43116",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2450,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x7adf33accdaaeab723b30ef512773b9bfae63234d6bb7b3d49b72e63107eb128",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001d9422aa3b0d371600010000000000000000000000000000000000000000000000000000000001312d000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000011b0000000000000000000000000000000000000000000000000000000000000002",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624756,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375447,
+        "timestamp": "2026-12-17T04:57:18.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139681244000000000000001",
+                    "400000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188166400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2451,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xff1cb50c8d904762de2beaea00b6ca39d0a6e4bb851627e2ec740c74c67677fc",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d9422aa3b0d371600010000000000000000000000000000000000000000000000000000000017d784000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624514,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375446,
+        "timestamp": "2026-12-17T04:52:01.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139663522000000000000001",
+                    "76439398",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2407743360000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2693,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x9f66cc4398738af2a0fc79b51a52086c0190aaa50d9402a0970cf21957070fc6",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d932cb909f2619d000100000000000000000000000000000000000000000000000000000000048e5f660000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624512,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375445,
+        "timestamp": "2026-12-17T04:51:59.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "326",
+                  [
+                    "19531000000000000001",
+                    "0",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2186784000000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37965",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2695,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x9b60e7ebc178a91280d7ecf690e4eaa1a5294c12fbc7d4bff7caf737309b6141",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000001460000000000000000000000000000000000000000000000010f0c0d053427800100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624289,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375444,
+        "timestamp": "2026-12-17T04:47:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2429000000000000001",
+                    "628",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2406222720000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37977",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 2918,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x2a63122f4f141afe5ec6a1122bf0191d93de705a87804409ebf8b98f15bf957e",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021b58aa16f6c800100000000000000000000000000000000000000000000000000000000000002740000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624289,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375443,
+        "timestamp": "2026-12-17T04:47:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139730462000000000000001",
+                    "89280000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2406983040000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2918,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x562cc064c18dd9ddda7702911f8b4ada0e8f03a0942dedad7efb64f3e7d43549",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d96cdb3b148924300010000000000000000000000000000000000000000000000000000000005524e000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624286,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375442,
+        "timestamp": "2026-12-17T04:47:06.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "139730462000000000000001",
+                    "117903639",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 2921,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x78cf8b010de449cddc0e5c558bba12a3fb6ef1f46baca7dc7dd5fa8b0ac28e32",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001d96cdb3b148924300010000000000000000000000000000000000000000000000000000000007071117000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624063,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375441,
+        "timestamp": "2026-12-17T04:42:16.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "101",
+                  [
+                    "139667270000000000000001",
+                    "109692377",
+                    "12"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 3144,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xf8c0864b3875f752907501766420c7f54e7fa3f6c5c96ac2d95dc23866ec35c7",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f6000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000001d9360bc9c16cbc70001000000000000000000000000000000000000000000000000000000000689c5d9000000000000000000000000000000000000000000000000000000000000000c",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624061,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375440,
+        "timestamp": "2026-12-17T04:42:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2416000000000000001",
+                    "70",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2186092800000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37953",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 3146,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x6f35717294114039659a80fed872de6ed6703dff29a320226f22c7c6488ac2b9",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f00000000000000000000000000000000000000000000000021875b331158000100000000000000000000000000000000000000000000000000000000000000460000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16624061,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375439,
+        "timestamp": "2026-12-17T04:42:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139667270000000000000001",
+                    "200000000",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188166400000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 3146,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xa04b120bf9369efe936aae831287cd3dee72895ef1be9de82289c91652c25496",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d9360bc9c16cbc70001000000000000000000000000000000000000000000000000000000000bebc2000000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16623830,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375438,
+        "timestamp": "2026-12-17T04:37:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "383",
+                  [
+                    "2417000000000000001",
+                    "9003180",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2406983040000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "37989",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 1,
+        "confirmations": 3377,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x53a001a2b8416225ea46577e7bb384a29633889e1c94dc6c8a19e7342e0a05d0",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f600000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000017f000000000000000000000000000000000000000000000000218ae8b1b61e800100000000000000000000000000000000000000000000000000000000008960ac0000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16623830,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375437,
+        "timestamp": "2026-12-17T04:37:14.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139647978000000000000001",
+                    "49400009",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "63360000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2407743360000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 3377,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xa4c302ea8c59a0cc8c9b73ccfeb8d78bca2fe7f2f666e04459835dc0f0d0421b",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d925501a84d6cf100010000000000000000000000000000000000000000000000000000000002f1c8c90000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16623828,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375436,
+        "timestamp": "2026-12-17T04:37:11.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPriceForArbitrum((uint32,(uint128,uint64,uint32),(uint64,uint32)) _update)",
+          "method_id": "7dc438a4",
+          "parameters": [
+            {
+              "name": "_update",
+              "type": "(uint32,(uint128,uint64,uint32),(uint64,uint32))",
+              "value": [
+                "110",
+                [
+                  "139647978000000000000001",
+                  "20076000",
+                  "16"
+                ],
+                [
+                  "278",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2484172800000000"
+        },
+        "method": "setPriceForArbitrum",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "43128",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 0,
+        "confirmations": 3379,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0x1cfa6b758e92c6a495aaef3a0b4d88b3eeb5d1b8ca9943b58ab634fc60c64b6b",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x7dc438a4000000000000000000000000000000000000000000000000000000000000006e000000000000000000000000000000000000000000001d925501a84d6cf1000100000000000000000000000000000000000000000000000000000000013255e0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000001160000000000000000000000000000000000000000000000000000000000000001",
+        "priority_fee": null
+      },
+      {
+        "has_error_in_internal_transactions": null,
+        "block_number": 16623596,
+        "exchange_rate": null,
+        "transaction_types": [
+          "contract_call"
+        ],
+        "historic_exchange_rate": null,
+        "nonce": 375435,
+        "timestamp": "2026-12-17T04:32:10.000000Z",
+        "base_fee_per_gas": "48000000000",
+        "token_transfers": null,
+        "fhe_operations_count": 0,
+        "decoded_input": {
+          "method_call": "setPrice((uint32,(uint128,uint64,uint32))[] _price)",
+          "method_id": "3161b7f6",
+          "parameters": [
+            {
+              "name": "_price",
+              "type": "(uint32,(uint128,uint64,uint32))[]",
+              "value": [
+                [
+                  "183",
+                  [
+                    "139629094000000000000001",
+                    "38000007",
+                    "16"
+                  ]
+                ]
+              ]
+            }
+          ]
+        },
+        "gas_price": "57600000000",
+        "gas_limit": "220976",
+        "fee": {
+          "type": "actual",
+          "value": "2188857600000000"
+        },
+        "method": "setPrice",
+        "authorization_list": [],
+        "to": {
+          "ens_domain_name": null,
+          "hash": "0x3c2269811836af69497E5F486A85D7316753cf62",
+          "implementations": [
+            {
+              "address_hash": "0x4EE2F9B7cf3A68966c370F3eb2C16613d3235245",
+              "name": "PriceFeed"
+            }
+          ],
+          "is_contract": true,
+          "is_scam": false,
+          "is_verified": true,
+          "metadata": null,
+          "name": "OptimizedTransparentUpgradeableProxy",
+          "private_tags": [],
+          "proxy_type": "eip1967",
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "status": "ok",
+        "gas_used": "38001",
+        "from": {
+          "ens_domain_name": null,
+          "hash": "0x339d413CCEfD986b1B3647A9cfa9CBbE70A30749",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "value": "0",
+        "created_contract": null,
+        "transaction_tag": null,
+        "max_priority_fee_per_gas": null,
+        "position": 3,
+        "confirmations": 3611,
+        "token_transfers_overflow": null,
+        "type": 0,
+        "transaction_burnt_fee": null,
+        "confirmation_duration": [
+          0,
+          1283.0
+        ],
+        "revert_reason": null,
+        "max_fee_per_gas": null,
+        "hash": "0xaf99e813bdd8543ac6e3af55f797da5badb4e211d4d8510ee6fc67dbf0e8931f",
+        "result": "success",
+        "is_pending_update": false,
+        "raw_input": "0x3161b7f60000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000b7000000000000000000000000000000000000000000001d914ef0365aaa770001000000000000000000000000000000000000000000000000000000000243d5870000000000000000000000000000000000000000000000000000000000000010",
+        "priority_fee": null
+      }
+    ],
+    "next_page_params": {
+      "index": 3,
+      "block_number": 16623596
+    }
+  }
+}

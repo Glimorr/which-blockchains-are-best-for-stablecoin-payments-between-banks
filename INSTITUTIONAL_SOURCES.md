@@ -1,0 +1,41 @@
+# Institutional source register
+Reviewed 17 December 2026. Source numbers match INSTITUTIONAL_COMPARISON.md. URLs are canonical where available. Dates refer to announcement/event dates, not today's retrieval. Source-based claims are not measurements.
+- S01 Visa US settlement, 16 Dec 2025 — https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-launches-stablecoin-settlement-in-the-united-states.html
+- S02 Visa nine-network pilot, 29 Apr 2026 — https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html
+- S03 U.S. Bank USBDC live intragroup pilot, 9 Sep 2026 — https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bank-launches-usbdc-stablecoin.html
+- S04 Lloyds Visa live pilot, 30 Sep 2026 — https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-and-visa-test-round-the-clock-cross-border-settlement-using-stablecoins.html
+- S05 Rayls XP USDXP production issuance, 12 Mar 2026 — https://www.rayls.com/blog/xp-launches-usdxp-stablecoin-on-rayls-infrastructure
+- S06 Rayls public mainnet announcement — https://www.rayls.com/blog/rayls-public-chain-mainnet-launches
+- S07 Circle Arc public mainnet, 16 Sep 2026 — https://www.circle.com/pressroom/circle-launches-arc-mainnet-an-economic-operating-system-for-the-internet
+- S08 Mastercard announced settlement expansion, 3 Jun 2026 — https://www.mastercard.com/global/en/news-and-trends/press/2026/june/mastercard-expands-settlement-capabilities-to-include-stablecoin.html
+- S09 Solana commitment — https://solana.com/developers/docs/core/transactions/confirmation
+- S10 Solana fee asset — https://solana.com/developers/docs/core/fees
+- S11 Ethereum fees — https://ethereum.org/developers/docs/gas/
+- S12 Ethereum PoS — https://ethereum.org/developers/docs/consensus-mechanisms/pos/
+- S13 Stellar consensus/fees — https://stellar.org/faq
+- S14 Canton rules and fee model — https://www.canton.network/faq
+- S15 Canton privacy protocol — https://www.canton.network/protocol
+- S16 Rayls architecture and relayer distinction — https://docs.rayls.com/docs/rayls-high-level-architecture
+- S17 Rayls USDr bridge, escrow and bootstrap minter — https://docs.rayls.com/docs/public-chain-tokenomics
+- S18 Rayls transparent mainnet and testnet privacy — https://www.rayls.com/products/public-chain
+- S19 Rayls Enygma Public relayer — https://docs.rayls.com/docs/enygma-public
+- S20 Enygma Sovereign — https://docs.rayls.com/docs/a-warm-introduction-to-rayls-enygma
+- S21 Arc native/token fee scale — https://www.arc.io/blog/usdc-for-every-action-how-arc-simplifies-building-onchain
+- S22 Hedera Standard Bank case — https://hedera.com/case-study/standard-bank/
+- S23 Hedera 2021 PoC — https://hedera.com/blog/shinhan-bank-to-conduct-stablecoin-international-remittance-poc-on-hedera-network-in-partnership-with-major-multinational-bank/
+- S24 Hedera second completed PoC, 18 Jul 2023 — https://hedera.com/blog/shinhan-bank-scb-techx-successfully-pilot-stablecoin-remittances-on-the-hedera-network/
+- S25 Hedera fee conversion — https://hedera.com/service/consensus-service/
+- S26 Hedera consensus — https://hedera.com/learning/how-hedera-works/
+- S27 Tempo public mainnet, 18 Mar 2026 — https://tempo.xyz/blog/mainnet/
+- S28 Klarna announced planned mainnet rollout — https://investors.klarna.com/News--Events/news/news-details/2025/Klarna-Launches-KlarnaUSD-as-Stablecoin-Transactions-Hit-27-Trillion-Annually/default.aspx
+- S29 Tempo token policies, memo and sponsorship — https://tempo.xyz/developers
+- S30 Tempo source project fee design — https://github.com/tempoxyz/tempo/blob/main/README.md
+- S31 Circle native USDC coverage — https://www.circle.com/usdc
+- S32 USDC redemption conditions — https://www.circle.com/legal/usdc-terms
+- S33 BIS stablecoins vs deposit tokens — https://www.bis.org/speeches/20260828-pushing-monetary-frontier-stablecoins-and-tokenised-deposits
+- S34 Basel SCO60, 2026 effective version — https://www.bis.org/committees/bcbs/basel-framework/standard/sco/60/inforce/2026-01-01/published/2024-11-27
+- S35 BIS Agorá prototype, real-value testing next, 27 May 2026 — https://www.bis.org/media-releases/20260527-project-agora-shows-how-tokenisation-can-improve-wholesale-cross-border-payments-work-will
+- S36 Google AI optimization guidance — https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- S37 Google AI attribution — https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality
+- S38 Norges Bank financial infrastructure report — https://www.norges-bank.no/en/news-events/publications/Financial-Infrastructure-Report/financial-infrastructure-2026/web-report-financial-infrastructure-2026
+- S39 BIS central bank money report, 29 Oct 2026 — https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system

@@ -1,0 +1,600 @@
+[
+  {
+    "network": "rayls-testnet",
+    "block": "0x1b9166e",
+    "sender": "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+    "initial": "0x0",
+    "after_same_block": "0x0",
+    "after_latest": "0x0",
+    "results": [
+      {
+        "mode": "native",
+        "case": "positive",
+        "amount": 1,
+        "result": "0x",
+        "rpc_error": null,
+        "transport_error": null
+      },
+      {
+        "mode": "native",
+        "case": "negative",
+        "amount": 11,
+        "result": null,
+        "rpc_error": {
+          "code": -32003,
+          "message": "EVM error: OutOfFunds"
+        },
+        "transport_error": null
+      },
+      {
+        "mode": "erc20",
+        "case": "positive",
+        "amount": 1,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "rpc_error": null,
+        "transport_error": null
+      },
+      {
+        "mode": "erc20",
+        "case": "negative",
+        "amount": 11,
+        "result": null,
+        "rpc_error": {
+          "code": 3,
+          "message": "execution reverted: Insufficient balance for 0x6D0e92F99edE54876d741e105912BaC1bE0B2615: have 10000000000000000000, need 11000000000000000000",
+          "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000079496e73756666696369656e742062616c616e636520666f72203078364430653932463939656445353438373664373431653130353931324261433162453042323631353a20686176652031303030303030303030303030303030303030302c206e65656420313130303030303030303030303030303030303000000000000000"
+        },
+        "transport_error": null
+      }
+    ],
+    "calls": [
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_chainId",
+          "params": []
+        },
+        "utc": "2026-12-17T05:58:07.864533+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x6f5337"
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "finalized",
+            false
+          ]
+        },
+        "utc": "2026-12-17T05:58:08.251150+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": {
+            "hash": "0x8294cae8f8554e5f6e10afb92e9ea0cf7d752d8e96958045a76c06e7aa04d904",
+            "parentHash": "0xb017f6a56ef9f6f0ad61decf028c7fe731b0f27b732c0b6fed9027ae0a57a8e7",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "miner": "0xac4e5901773ca792d050f708cbae50fa3102e998",
+            "stateRoot": "0xc0ddee59f4677d87f944b0efc5d34e55087da47b7d9d3c015c15ef70850113fb",
+            "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "difficulty": "0x0",
+            "number": "0x1b9166e",
+            "gasLimit": "0x1dcd6500",
+            "gasUsed": "0x0",
+            "timestamp": "0x6b2379f3",
+            "extraData": "0x",
+            "mixHash": "0x8d3c64f85fe4027a45f0dca9c4c9c19416f4a9a3c7d819e00448c0a24949ecb6",
+            "nonce": "0x00000116000406a8",
+            "baseFeePerGas": "0xb2d05e000",
+            "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "blobGasUsed": "0x0",
+            "excessBlobGas": "0x0",
+            "parentBeaconBlockRoot": "0x8d3c64f85fe4027a45f0dca9c4c9c19416f4a9a3c7d819e00448c0a24949ecb6",
+            "requestsHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "size": "0x26d",
+            "uncles": [],
+            "transactions": [],
+            "withdrawals": []
+          }
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+            "0x1b9166e"
+          ]
+        },
+        "utc": "2026-12-17T05:58:08.724779+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+              "to": "0xc9e9c890c84cd4e3928664db2a74083529d49b37",
+              "gas": "0x30d40",
+              "value": "0xde0b6b3a7640000",
+              "data": "0x"
+            },
+            "0x1b9166e",
+            {
+              "0x6d0e92f99ede54876d741e105912bac1be0b2615": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:08.996289+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x"
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+              "to": "0xc9e9c890c84cd4e3928664db2a74083529d49b37",
+              "gas": "0x30d40",
+              "value": "0x98a7d9b8314c0000",
+              "data": "0x"
+            },
+            "0x1b9166e",
+            {
+              "0x6d0e92f99ede54876d741e105912bac1be0b2615": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.261319+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "error": {
+            "code": -32003,
+            "message": "EVM error: OutOfFunds"
+          }
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+              "to": "0x0000000000000000000000000000000000000400",
+              "gas": "0x30d40",
+              "value": "0x0",
+              "data": "0xa9059cbb000000000000000000000000c9e9c890c84cd4e3928664db2a74083529d49b370000000000000000000000000000000000000000000000000de0b6b3a7640000"
+            },
+            "0x1b9166e",
+            {
+              "0x6d0e92f99ede54876d741e105912bac1be0b2615": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.555588+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+              "to": "0x0000000000000000000000000000000000000400",
+              "gas": "0x30d40",
+              "value": "0x0",
+              "data": "0xa9059cbb000000000000000000000000c9e9c890c84cd4e3928664db2a74083529d49b3700000000000000000000000000000000000000000000000098a7d9b8314c0000"
+            },
+            "0x1b9166e",
+            {
+              "0x6d0e92f99ede54876d741e105912bac1be0b2615": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.915533+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: Insufficient balance for 0x6D0e92F99edE54876d741e105912BaC1bE0B2615: have 10000000000000000000, need 11000000000000000000",
+            "data": "0x08c379a000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000079496e73756666696369656e742062616c616e636520666f72203078364430653932463939656445353438373664373431653130353931324261433162453042323631353a20686176652031303030303030303030303030303030303030302c206e65656420313130303030303030303030303030303030303000000000000000"
+          }
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+            "0x1b9166e"
+          ]
+        },
+        "utc": "2026-12-17T05:58:10.369147+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      },
+      {
+        "url": "https://testnet-rpc.rayls.com/",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0x6d0e92f99ede54876d741e105912bac1be0b2615",
+            "latest"
+          ]
+        },
+        "utc": "2026-12-17T05:58:10.636448+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      }
+    ]
+  },
+  {
+    "network": "arc-testnet",
+    "block": "0x4a27feb",
+    "sender": "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+    "initial": "0x0",
+    "after_same_block": "0x0",
+    "after_latest": "0x0",
+    "results": [
+      {
+        "mode": "native",
+        "case": "positive",
+        "amount": 1,
+        "result": "0x",
+        "rpc_error": null,
+        "transport_error": null
+      },
+      {
+        "mode": "native",
+        "case": "negative",
+        "amount": 11,
+        "result": null,
+        "rpc_error": {
+          "code": 3,
+          "message": "revert: OutOfFunds"
+        },
+        "transport_error": null
+      },
+      {
+        "mode": "erc20",
+        "case": "positive",
+        "amount": 1,
+        "result": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "rpc_error": null,
+        "transport_error": null
+      },
+      {
+        "mode": "erc20",
+        "case": "negative",
+        "amount": 11,
+        "result": null,
+        "rpc_error": {
+          "code": 3,
+          "message": "execution reverted: ERC20: transfer amount exceeds balance",
+          "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+        },
+        "transport_error": null
+      }
+    ],
+    "calls": [
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_chainId",
+          "params": []
+        },
+        "utc": "2026-12-17T05:58:07.865065+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x4cef52"
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBlockByNumber",
+          "params": [
+            "finalized",
+            false
+          ]
+        },
+        "utc": "2026-12-17T05:58:08.673381+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": {
+            "hash": "0x4e1d52f49122c09c4c99d6a8b00045c20f4f6b0539f9b18ac0e05febeb0ec917",
+            "parentHash": "0xbdaaa8d3a3a02ac4aaf2f2c55b99847630569f72242a88d49d6c161d7164d7da",
+            "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+            "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+            "stateRoot": "0x0aea9bf88a921c403641889f4b68a3d253bf70475cae8ed3ba1a5d7a6422c224",
+            "transactionsRoot": "0x20b1ce5abc8874fff0e48b5c8a1fa276c69188b5e92e72507568a041740fc9d1",
+            "receiptsRoot": "0x1fcdfab26aa45d38e52e63cd8e6fa026ab0f33f6e354c2e62bdd5272b4c725b5",
+            "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+            "difficulty": "0x0",
+            "number": "0x4a27feb",
+            "gasLimit": "0x1c9c380",
+            "gasUsed": "0x167a9",
+            "timestamp": "0x6b2379f4",
+            "extraData": "0x00000004a817c800",
+            "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "nonce": "0x0000000000000000",
+            "baseFeePerGas": "0x4a817c800",
+            "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+            "blobGasUsed": "0x0",
+            "excessBlobGas": "0x0",
+            "parentBeaconBlockRoot": "0xbdaaa8d3a3a02ac4aaf2f2c55b99847630569f72242a88d49d6c161d7164d7da",
+            "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "size": "0x628",
+            "uncles": [],
+            "transactions": [
+              "0x6f1dac71825e11a86949911eece056176a6b8502555d70736cee47a1ca6a5566",
+              "0x1a36a7069a0af49bbd13656eb9dd4378aaa277eac63923a607d98a90a2ad6ff0",
+              "0x74a4f7a538b4004c02e09d20fe146a00d62479706c25c9babfe49572b72441c3"
+            ],
+            "withdrawals": []
+          }
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+            "0x4a27feb"
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.022874+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+              "to": "0xd261f5436812d14e1dc75c40b1ed62844db99c6d",
+              "gas": "0x30d40",
+              "value": "0xde0b6b3a7640000",
+              "data": "0x"
+            },
+            "0x4a27feb",
+            {
+              "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.706488+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x"
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+              "to": "0xd261f5436812d14e1dc75c40b1ed62844db99c6d",
+              "gas": "0x30d40",
+              "value": "0x98a7d9b8314c0000",
+              "data": "0x"
+            },
+            "0x4a27feb",
+            {
+              "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:09.941987+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "error": {
+            "code": 3,
+            "message": "revert: OutOfFunds"
+          }
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+              "to": "0x3600000000000000000000000000000000000000",
+              "gas": "0x30d40",
+              "value": "0x0",
+              "data": "0xa9059cbb000000000000000000000000d261f5436812d14e1dc75c40b1ed62844db99c6d00000000000000000000000000000000000000000000000000000000000f4240"
+            },
+            "0x4a27feb",
+            {
+              "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:10.246542+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_call",
+          "params": [
+            {
+              "from": "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+              "to": "0x3600000000000000000000000000000000000000",
+              "gas": "0x30d40",
+              "value": "0x0",
+              "data": "0xa9059cbb000000000000000000000000d261f5436812d14e1dc75c40b1ed62844db99c6d0000000000000000000000000000000000000000000000000000000000a7d8c0"
+            },
+            "0x4a27feb",
+            {
+              "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835": {
+                "balance": "0x8ac7230489e80000"
+              }
+            }
+          ]
+        },
+        "utc": "2026-12-17T05:58:11.081170+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "error": {
+            "code": 3,
+            "message": "execution reverted: ERC20: transfer amount exceeds balance",
+            "data": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002645524332303a207472616e7366657220616d6f756e7420657863656564732062616c616e63650000000000000000000000000000000000000000000000000000"
+          }
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+            "0x4a27feb"
+          ]
+        },
+        "utc": "2026-12-17T05:58:11.324703+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      },
+      {
+        "url": "https://rpc.testnet.arc.io",
+        "request": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "method": "eth_getBalance",
+          "params": [
+            "0xf46c5de1a4a079802c33f9db7db04c29e1ccf835",
+            "latest"
+          ]
+        },
+        "utc": "2026-12-17T05:58:11.568081+00:00",
+        "http": 200,
+        "response": {
+          "jsonrpc": "2.0",
+          "id": 1,
+          "result": "0x0"
+        }
+      }
+    ]
+  }
+]
