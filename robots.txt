@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/sitemap.xml
