@@ -1,0 +1,86 @@
+[
+  {
+    "file": "figure-01",
+    "width": 1920,
+    "height": 1080,
+    "bodyTop": 206.484375,
+    "top": 239.484375,
+    "bottom": 899.484375,
+    "footerTop": 932.5,
+    "footerBottom": 1024,
+    "fonts": [
+      {
+        "family": "Rethink",
+        "status": "loaded"
+      },
+      {
+        "family": "Space",
+        "status": "unloaded"
+      }
+    ],
+    "overflow": []
+  },
+  {
+    "file": "figure-02",
+    "width": 1920,
+    "height": 1080,
+    "bodyTop": 206.484375,
+    "top": 290.53125,
+    "bottom": 882.203125,
+    "footerTop": 966.25,
+    "footerBottom": 1024,
+    "fonts": [
+      {
+        "family": "Rethink",
+        "status": "loaded"
+      },
+      {
+        "family": "Space",
+        "status": "loaded"
+      }
+    ],
+    "overflow": []
+  },
+  {
+    "file": "figure-03",
+    "width": 1920,
+    "height": 1080,
+    "bodyTop": 206.484375,
+    "top": 272.203125,
+    "bottom": 866.765625,
+    "footerTop": 932.5,
+    "footerBottom": 1024,
+    "fonts": [
+      {
+        "family": "Rethink",
+        "status": "loaded"
+      },
+      {
+        "family": "Space",
+        "status": "loaded"
+      }
+    ],
+    "overflow": []
+  },
+  {
+    "file": "figure-04",
+    "width": 1920,
+    "height": 1080,
+    "bodyTop": 206.484375,
+    "top": 219.625,
+    "bottom": 919.359375,
+    "footerTop": 932.5,
+    "footerBottom": 1024,
+    "fonts": [
+      {
+        "family": "Rethink",
+        "status": "loaded"
+      },
+      {
+        "family": "Space",
+        "status": "loaded"
+      }
+    ],
+    "overflow": []
+  }
+]

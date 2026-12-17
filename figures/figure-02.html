@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>When is a stablecoin payment complete?</title><style>
+@font-face{font-family:Rethink;src:local('Rethink Sans');font-weight:100 900}
+@font-face{font-family:Space;src:local('Space Grotesk');font-weight:300 700}
+*{box-sizing:border-box}html,body{margin:0;width:1920px;height:1080px}body{font:32px/1.32 Rethink,Arial,sans-serif;color:#211c32;background:#f9f8f6}
+main{width:1920px;height:1080px;padding:72px 96px 56px;display:flex;flex-direction:column;position:relative;background:linear-gradient(145deg,#fdfcfa,#f6f4f9)}
+h1{font-size:70px;line-height:1.07;letter-spacing:-2.9px;margin:0 0 18px;font-weight:740;max-width:1728px}
+.sub{font-size:32px;color:#655d73;margin:0;max-width:1650px;line-height:1.3}
+.body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:30px;padding:30px 0}
+footer{border-top:2px solid #ded9e3;padding-top:22px;color:#625970;font-size:25px;line-height:1.35}
+h2{font-size:38px;line-height:1.12;margin:0 0 18px;font-weight:710;letter-spacing:-.6px}
+p{margin:10px 0}.label{font-size:26px;font-weight:680;color:#6b607c;letter-spacing:.7px}
+.num{font:650 86px/1 Space,Rethink,sans-serif;letter-spacing:-3px;color:#50319b;font-variant-numeric:tabular-nums}
+.accent{color:#50319b}.green{color:#176950}.amber{color:#895416}
+.row{display:flex;gap:36px;align-items:stretch}.col{flex:1;min-width:0}.arrow{align-self:center;font-size:52px;color:#967acb;flex:0 0 48px;text-align:center}
+.panel{border:2px solid #ddd6e8;background:white;border-radius:20px;padding:34px;min-width:0}
+.rule{height:2px;background:#e1dce8;margin:18px 0}
+.call{background:#eee8fa;border-left:8px solid #7955be;padding:23px 30px;font-weight:610;font-size:31px;color:#342354}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:31px;table-layout:fixed}
+th{background:#2d2342;color:#fff;font-size:25px;font-weight:640;letter-spacing:.2px;padding:24px 26px;text-align:left}
+td{padding:24px 26px;border-bottom:2px solid #e3dfe8;vertical-align:middle;line-height:1.18;background:#fff}
+tr:nth-child(even) td{background:#f5f1fa}
+th:first-child{border-radius:12px 0 0 0}th:last-child{border-radius:0 12px 0 0}
+.mini{font-size:27px;color:#625970}.stat{font:650 54px/1.1 Space,sans-serif;letter-spacing:-1.6px}
+.badge{font-weight:700;color:#176950}.small{font-size:25px;color:#625970}.violet{background:#ede6fb}.dark{background:#302244;color:#fff;border-color:#302244}.dark .num,.dark .label,.dark .mini{color:#d8f69f}.dark .small{color:#ded5ec}
+.stack{display:flex;flex-direction:column;gap:24px}.step{font:650 28px Space,sans-serif;color:#7a5eb5;margin-bottom:22px}
+svg text{font-family:Rethink,Arial,sans-serif}
+
+.comp{font-size:27px}.comp th{padding:12px 20px;font-size:25px}.comp td{padding:7px 20px;line-height:1.10}.comp .when{font-size:22px;color:#655d73;white-space:nowrap}.comp b{font-size:29px}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}.flow .panel{padding:24px}.flow h2{font-size:34px}.flow p{font-size:28px}
+.eq{font:650 44px/1.28 Space,Rethink,sans-serif;letter-spacing:-1.8px;white-space:nowrap;color:#50319b}.dark .eq{color:#d8f69f}.eq.smallnum{font-size:39px;letter-spacing:-1.2px}
+.metric{font:650 110px/1 Space,Rethink,sans-serif;letter-spacing:-5px;color:#50319b}
+.covercard{transform:rotate(-4deg);box-shadow:0 24px 50px #211c321a}.covercard:nth-child(2){transform:rotate(4deg);margin-top:80px}.coverhead{font-size:88px;letter-spacing:-4px;max-width:1030px}.coverrow{display:grid;grid-template-columns:1.15fr 1fr;gap:50px;align-items:center}
+</style><main><header><h1>When is a stablecoin payment complete?</h1><p class="sub">The bank must reconcile execution with the agreed settlement terms</p></header><div class="body"><div class="flow"><div class="panel "><div class="step" >01 / STEP</div><h2>Instruction</h2><p>Payment reference</p><p>Asset + amount</p></div><div class="panel "><div class="step" >02 / STEP</div><h2>Execution</h2><p>Transaction ID</p><p>Receipt + events</p></div><div class="panel "><div class="step" >03 / STEP</div><h2>Finality</h2><p>Network-specific</p><p>Finality rule</p></div><div class="panel "><div class="step" >04 / STEP</div><h2>Reconcile</h2><p>Payment + fee</p><p>Match instruction</p></div><div class="panel dark"><div class="step" style="color:#d8f69f">05 / STEP</div><h2>Discharge</h2><p>Agreed legal</p><p>Settlement terms</p></div></div><div class="call">A successful transaction is evidence of execution, not by itself legal discharge.</div><div class="panel"><h2>Controls across the entire payment lifecycle</h2><p>Issuer and redemption terms · counterparty access · custody · compliance · liquidity · operational recovery</p></div></div><footer>Sources: BIS stablecoins and tokenised deposits, Circle USDC terms, Basel cryptoasset framework and network finality documentation.</footer></main></html>
