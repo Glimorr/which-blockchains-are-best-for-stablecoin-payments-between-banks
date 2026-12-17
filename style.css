@@ -12,3 +12,5 @@
 html:not(.enhanced) .buttons,html:not(.enhanced) .archive-tools,html:not(.enhanced) #motion-toggle{display:none}
 html:not(.enhanced) .lifecycle button{pointer-events:none}
 @media(max-width:760px){.hero h1{font-size:clamp(35px,9vw,54px);max-width:100%;text-wrap:balance}.rail-legend{font-size:9px}.hero .answer{font-size:15px}}
+
+.theatre{display:flex;flex-direction:column}.theatre-caption{order:-1;border-bottom:1px solid var(--line)}.theatre-caption .load-video{background:var(--accent);color:var(--dark);border-color:var(--accent);font-weight:700}.hero-stats a:hover{color:var(--accent)}
