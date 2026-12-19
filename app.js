@@ -59,7 +59,7 @@ $('#angle-prev').onclick=()=>{state.angle-=.74;emit()};
 $('#angle-next').onclick=()=>{state.angle+=.74;emit()};
 const requirements=[
  ['Solana · Ethereum · Stellar','Confirm that both banks can hold and redeem the same asset on the chosen network.',[0,1,2],'Public settlement'],
- ['Canton · Rayls Sovereign','Check participant permissions, auditor access and recovery. Rayls public mainnet is transparent.',[3,4],'Controlled visibility'],
+ ['Canton · Rayls Private Networks','On Rayls, a Private Network connects the banks’ Sovereign ledgers. Check membership rules and auditor access.',[3,4],'Controlled visibility'],
  ['Arc · Rayls Public Chain · Tempo','Identify the fee payer, the asset and its units. Fee design alone cannot rank costs.',[5,4,7],'Stablecoin fees'],
  ['Hedera','The bank trials tested remittances on a distributed ledger. Production use needs separate evidence.',[6],'Remittance prototype']
 ];
