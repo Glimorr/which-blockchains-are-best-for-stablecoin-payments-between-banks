@@ -1,18 +1,14 @@
 # Which blockchains are best for stablecoin payments between banks?
 
-Solana, Ethereum and Stellar are strong candidates for public stablecoin settlement between banks, while Canton and Rayls Sovereign are worth evaluating when institutions need controlled participation or confidential payments. Arc, Rayls Public Chain and Tempo offer stablecoin-oriented fee models, and Hedera has documented bank-remittance trials; the right choice depends on the settlement asset, counterparty access, finality, redemption, privacy and reconciliation.
+[Solana, Ethereum and Stellar](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html) are strong candidates for public stablecoin payments between banks. For confidential payments, banks can compare [Canton](https://www.canton.network/protocol) with a [Rayls Private Network](https://docs.rayls.com/docs/rayls-private-networks) connecting their [Rayls Sovereign ledgers](https://docs.rayls.com/docs/a-warm-introduction-rayls-sovereign).
 
-Research and deployment snapshot: as of 17 December 2026.
+Both banks must agree on the asset, redemption terms and when the payment becomes final. They also need to match each payment instruction to the correct transfer.
 
-[Explore Settlement Atlas](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/) or watch the two films with transcripts and sources.
-
-1. [Choosing a network · 2:00](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/network-selection/) compares public and controlled settlement across eight networks.
-2. [Reconciling a payment · 1:50](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/reconciliation/) shows why a 23.91 USDC transfer appeared within a 347.24 USDC balance change.
-
+On 17 December 2026, the study examined [33 historical public transactions](data/complete-observation-index.csv). In [Ethereum block 26,647,913](https://etherscan.io/block/26647913), three transfers between the same addresses totalled [347.24 USDC](evidence/ethereum-block-delta-dd174da1b1a6.json). The [selected transfer](https://etherscan.io/tx/0xdd174da1b1a6502cc1bd7c00bcf881ec4594a37280d0dd9aa7c243cb4bea71e3) was only 23.91 USDC. The records illustrate reconciliation and do not identify the wallets as banks.
 
 ## Which networks have institutional payment evidence?
 
-Here is the shortlist I would use for an initial bank assessment. The deployment status matters as much as the network name.
+As of 17 December 2026, the evidence ranges from live settlement with Visa to internal bank pilots and stablecoin issuance. The distinction matters when choosing a network for two independent banks.
 
 | Network | Institution and use case | Adoption status and date |
 |---|---|---|
@@ -20,18 +16,23 @@ Here is the shortlist I would use for an initial bank assessment. The deployment
 | Ethereum | Visa's multi-network stablecoin settlement program | [Supported pilot network, April 29, 2026](https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-expands-stablecoin-settlement-adds-five-blockchains.html) |
 | Stellar | U.S. Bank moved USBDC between its North American and European entities | [Completed live intragroup pilot, September 9, 2026](https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bank-launches-usbdc-stablecoin.html) |
 | Canton | Lloyds used its own Canton node while Visa supported settlement on a separate public chain | [Completed live multi-rail pilot, September 30, 2026](https://www.lloydsbankinggroup.com/media/press-releases/2026/lloyds-banking-group/lloyds-and-visa-test-round-the-clock-cross-border-settlement-using-stablecoins.html) |
-| Rayls | XP issued USDXP through its Clear brokerage on Rayls infrastructure | [Production issuance reported by Rayls, March 12, 2026](https://www.rayls.com/blog/xp-launches-usdxp-stablecoin-on-rayls-infrastructure) |
+| Rayls | XP issued USDXP through Clear on Rayls. The announcement does not document interbank settlement. | [Production issuance reported by Rayls, March 12, 2026](https://www.rayls.com/blog/xp-launches-usdxp-stablecoin-on-rayls-infrastructure) |
 | Arc | Circle launched a public L1 for financial markets and payments | [Public mainnet, September 16, 2026](https://www.circle.com/pressroom/circle-launches-arc-mainnet-an-economic-operating-system-for-the-internet) |
 | Hedera (hashgraph DLT) | Standard Bank and Shinhan Bank explored stablecoin remittances | [Proof of concept](https://hedera.com/case-study/standard-bank/); [separate follow-up pilot with SCB TechX and a Taiwanese institution, July 18, 2023](https://hedera.com/blog/shinhan-bank-scb-techx-successfully-pilot-stablecoin-remittances-on-the-hedera-network/) |
 | Tempo | Payments-focused public L1; Mastercard included Tempo in its planned settlement expansion | [Mainnet, March 18, 2026](https://tempo.xyz/blog/mainnet/); [announced support, June 3, 2026](https://www.mastercard.com/global/en/news-and-trends/press/2026/june/mastercard-expands-settlement-capabilities-to-include-stablecoin.html) |
 
-These are different kinds of evidence. Settling with Visa is not proof of a bilateral payment between two unrelated banks. U.S. Bank's pilot was within its own group. XP's issuance is not evidence that banks already settle with each other in USDr. Arc's launch and Mastercard's expansion plans are infrastructure and rollout evidence, not proof of completed bank payments. Hedera is a distributed ledger rather than a conventional blockchain, but its bank-remittance experiments make it relevant.
+Cross River Bank and Lead Bank settled obligations with Visa. U.S. Bank moved funds within its own group. Neither example establishes that two unrelated banks settled directly with each other. Arc launched its mainnet. Mastercard announced plans to expand settlement support. Hedera is a distributed ledger included here for its bank remittance trials.
 
 This is a focused shortlist, not a list of every supported chain. Visa and Mastercard also identify networks such as Avalanche, Base, Polygon and XRPL in their respective programs.
 
 ![Eight settlement networks and ledgers with institution, use case and deployment status.](figures/figure-01.png)
 
 *Institutional payment evidence, as of 17 December 2026. Pilots, issuance, announcements and live activity are distinct.*
+
+[Explore Settlement Atlas](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/) or watch the two films with transcripts and sources.
+
+1. [Choosing a network · 2:00](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/network-selection/) compares public and controlled settlement across eight networks.
+2. [Reconciling a payment · 1:50](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/reconciliation/) follows a payment from its transfer event to the sender’s final debit.
 
 ## What a bank needs before it sends a stablecoin
 
@@ -143,7 +144,7 @@ For a bank, Rayls' institutional EVM architecture and USDr fee model are useful 
 
 For an existing public USDC arrangement, I would start with Solana or Ethereum, and consider Stellar where the asset and counterparties support it. Solana has the named Visa banking example, while Ethereum and Stellar are also supported by Visa's pilot.
 
-For controlled participation and commercial confidentiality, I would assess Canton and Rayls Sovereign/Private Networks. Require actual auditor access, contractual governance and operational recovery procedures. Do not assume public-chain transparency or testnet privacy is acceptable for confidential production payments.
+For confidential interbank payments, I would compare Canton with a Rayls Private Network. Each bank runs its own Rayls Sovereign ledger and agrees with the other participants on who can join the network. Require actual auditor access, contractual governance and operational recovery procedures. Do not assume public-chain transparency or testnet privacy is acceptable for confidential production payments.
 
 For stablecoin-denominated fees, Arc, Rayls Public Chain and Tempo deserve comparison. [Tempo's payment design](https://github.com/tempoxyz/tempo/blob/main/README.md) includes payment memos and fee sponsorship; [Hedera](https://hedera.com/use-cases/payments/) prices fees in USD but charges HBAR. Stellar uses [XLM fees](https://stellar.org/faq). Verify who actually pays fees and which payment assets are eligible. Hedera and Tempo were assessed from documents, not tested in this study.
 
