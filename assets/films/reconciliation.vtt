@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.560
+A payment for $23.91.
+
+2
+00:00:03.560 --> 00:00:07.350
+A balance change of $347.24.
+
+3
+00:00:07.350 --> 00:00:09.520
+Which number should the bank book?
+
+4
+00:00:10.067 --> 00:00:13.583
+On Ethereum, three USDC transfers shared the same
+
+5
+00:00:13.583 --> 00:00:17.233
+sender, recipient and block. The first was our payment.
+
+6
+00:00:17.633 --> 00:00:20.283
+The other two explain the difference. Match the
+
+7
+00:00:20.283 --> 00:00:23.133
+transaction hash and transfer event to the instruction.
+
+8
+00:00:23.583 --> 00:00:25.617
+Account for gas in ether separately.
+
+9
+00:00:26.183 --> 00:00:29.950
+On Solana, look inside the transaction. One outer
+
+10
+00:00:29.950 --> 00:00:33.917
+instruction moved a single raw unit of USDC. The source
+
+11
+00:00:33.917 --> 00:00:37.250
+account lost ten. An inner transfer moved the other
+
+12
+00:00:37.250 --> 00:00:39.767
+nine. These are millionths of a dollar.
+
+13
+00:00:40.250 --> 00:00:43.450
+Now look at the Rayls testnet. The recipient got one
+
+14
+00:00:43.450 --> 00:00:47.150
+hundredth of a test USDr. The sender paid that amount
+
+15
+00:00:47.150 --> 00:00:50.517
+plus the fee. Both entries used the same asset.
+
+16
+00:00:50.967 --> 00:00:54.883
+Arc presents a different trap. Native USDC has eighteen
+
+17
+00:00:54.883 --> 00:00:58.833
+decimal places. The token view shows six. Keep the full
+
+18
+00:00:58.833 --> 00:01:01.433
+precision for reconciliation. Adding those views
+
+19
+00:01:01.433 --> 00:01:03.283
+together would count the money twice.
+
+20
+00:01:04.017 --> 00:01:07.383
+We also ran four payments on a local Rayls Axyl node.
+
+21
+00:01:07.650 --> 00:01:10.967
+All four succeeded. Only two initially matched the
+
+22
+00:01:10.967 --> 00:01:12.300
+amount plus fee rule.
+
+23
+00:01:12.567 --> 00:01:15.133
+In the other two, the sender also received the block
+
+24
+00:01:15.133 --> 00:01:18.533
+fee. Accounting for that credit reconciled all four.
+
+25
+00:01:18.867 --> 00:01:21.783
+This was a local experiment. It tells us nothing about
+
+26
+00:01:21.783 --> 00:01:23.600
+who receives fees on mainnet.
+
+27
+00:01:23.883 --> 00:01:26.833
+During the study, fresh network queries confirmed the
+
+28
+00:01:26.833 --> 00:01:30.333
+twenty-six baseline records. A separate offline replay
+
+29
+00:01:30.333 --> 00:01:33.033
+rebuilt those records and caught nine deliberately
+
+30
+00:01:33.033 --> 00:01:36.417
+altered inputs. Seven additional observations brought
+
+31
+00:01:36.417 --> 00:01:38.983
+the historical sample to thirty-three.
+
+32
+00:01:38.983 --> 00:01:42.383
+So book the individual transfer. Check the fee payer,
+
+33
+00:01:42.617 --> 00:01:46.167
+the beneficiary and the units. Then verify the result
+
+34
+00:01:46.167 --> 00:01:48.117
+against the records in Settlement Atlas.

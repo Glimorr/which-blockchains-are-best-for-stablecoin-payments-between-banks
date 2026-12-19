@@ -1,0 +1,149 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.050
+Which blockchains are best for stablecoin payments
+
+2
+00:00:03.050 --> 00:00:06.883
+between banks? Solana, Ethereum and Stellar are
+
+3
+00:00:06.883 --> 00:00:09.767
+candidates for public settlement. Canton and Rayls
+
+4
+00:00:09.767 --> 00:00:12.350
+Sovereign are worth evaluating when banks need
+
+5
+00:00:12.350 --> 00:00:15.133
+controlled participation or confidentiality.
+
+6
+00:00:15.550 --> 00:00:18.833
+Start with the payment arrangement. Visa says Cross
+
+7
+00:00:18.833 --> 00:00:22.817
+River and Lead Bank began settling with Visa in USDC on
+
+8
+00:00:22.817 --> 00:00:26.567
+Solana. Ethereum is on Visa’s pilot list. US
+
+9
+00:00:26.567 --> 00:00:29.717
+Bank’s Stellar pilot moved funds between entities in its
+
+10
+00:00:29.717 --> 00:00:30.400
+own group.
+
+11
+00:00:30.850 --> 00:00:33.933
+For restricted visibility, Lloyds used its own Canton
+
+12
+00:00:33.933 --> 00:00:36.817
+node in a Visa pilot that also used a public chain.
+
+13
+00:00:36.817 --> 00:00:40.383
+Rayls Sovereign gives institutions their own EVM
+
+14
+00:00:40.383 --> 00:00:43.267
+ledgers. The Rayls public mainnet is transparent.
+
+15
+00:00:43.267 --> 00:00:46.100
+Enygma Public is a testnet pilot.
+
+16
+00:00:46.717 --> 00:00:50.633
+Now follow the fee. Ethereum charges gas in ether.
+
+17
+00:00:51.033 --> 00:00:54.483
+Arc uses USDC, and the Rayls public chain uses
+
+18
+00:00:54.483 --> 00:00:58.283
+USDr. Tempo adds stablecoin payments and fee
+
+19
+00:00:58.283 --> 00:01:01.883
+sponsorship. On Hedera, fees are priced in dollars and
+
+20
+00:01:01.883 --> 00:01:05.550
+paid in HBAR. Its bank remittance work was a proof of
+
+21
+00:01:05.550 --> 00:01:06.083
+concept.
+
+22
+00:01:06.667 --> 00:01:09.383
+Before releasing a payment, confirm the asset and
+
+23
+00:01:09.383 --> 00:01:12.250
+counterparty, record the instruction, and check
+
+24
+00:01:12.250 --> 00:01:16.167
+technical finality. Reconcile the amount and fee, then
+
+25
+00:01:16.167 --> 00:01:19.267
+apply the legal settlement terms. These are separate
+
+26
+00:01:19.267 --> 00:01:23.167
+stages. Bridging out of Rayls and redeeming USDC for
+
+27
+00:01:23.167 --> 00:01:25.383
+bank funds are separate steps as well.
+
+28
+00:01:25.767 --> 00:01:29.417
+Here is why reconciliation matters. In one Ethereum
+
+29
+00:01:29.417 --> 00:01:33.050
+block, a twenty-three dollar and ninety-one cent USDC
+
+30
+00:01:33.050 --> 00:01:36.133
+payment shared a sender and recipient with two other
+
+31
+00:01:36.133 --> 00:01:39.633
+transfers. Together they moved three hundred forty-seven
+
+32
+00:01:39.633 --> 00:01:42.817
+dollars and twenty-four cents. The transaction and event
+
+33
+00:01:42.817 --> 00:01:44.917
+identify the individual payment.
+
+34
+00:01:45.367 --> 00:01:48.933
+Start with the rail both banks can operate, the asset
+
+35
+00:01:48.933 --> 00:01:51.833
+they can redeem, and the evidence they can reconcile.
+
+36
+00:01:52.217 --> 00:01:55.367
+Open Settlement Atlas for the eight-rail comparison, the
+
+37
+00:01:55.367 --> 00:01:58.367
+transaction records, and the reproducible research.
