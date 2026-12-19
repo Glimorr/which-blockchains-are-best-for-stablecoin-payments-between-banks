@@ -4,6 +4,11 @@ Solana, Ethereum and Stellar are strong candidates for public stablecoin settlem
 
 Research and deployment snapshot: as of 17 December 2026.
 
+[Explore Settlement Atlas](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/) or watch the two films with transcripts and sources.
+
+1. [Choosing a network · 2:00](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/network-selection/) compares public and controlled settlement across eight networks.
+2. [Reconciling a payment · 1:50](https://glimorr.github.io/which-blockchains-are-best-for-stablecoin-payments-between-banks/watch/reconciliation/) shows why a 23.91 USDC transfer appeared within a 347.24 USDC balance change.
+
 
 ## Which networks have institutional payment evidence?
 
